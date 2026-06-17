@@ -1,0 +1,3850 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ศูนย์ซ่อมมือถือรัตภูมิ — Source Code Index</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', sans-serif; background: #f6f8fa; color: #24292f; display: flex; min-height: 100vh; }
+  #sidebar { width: 280px; min-width: 220px; background: #fff; border-right: 1px solid #d0d7de; padding: 20px 12px; position: sticky; top: 0; height: 100vh; overflow-y: auto; flex-shrink: 0; }
+  #sidebar h1 { font-size: 14px; font-weight: 700; color: #0969da; margin-bottom: 12px; line-height: 1.4; }
+  #sidebar ul { list-style: none; }
+  #sidebar > ul > li { margin-bottom: 10px; }
+  #sidebar > ul > li > a { font-weight: 600; font-size: 13px; color: #24292f; text-decoration: none; }
+  #sidebar ul ul { margin-left: 12px; margin-top: 4px; }
+  #sidebar ul ul li { margin-bottom: 3px; }
+  #sidebar ul ul li a { font-size: 12px; color: #57606a; text-decoration: none; font-family: monospace; }
+  #sidebar a:hover { color: #0969da; text-decoration: underline; }
+  #content { flex: 1; padding: 32px 40px; max-width: 1100px; }
+  h2 { font-size: 18px; font-weight: 700; margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 2px solid #d0d7de; color: #24292f; }
+  .file-block { margin-bottom: 24px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden; background: #fff; }
+  .file-header { background: #f6f8fa; padding: 8px 16px; font-family: monospace; font-size: 13px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; }
+  pre { overflow-x: auto; margin: 0; }
+  pre code { display: block; padding: 16px; font-size: 12.5px; line-height: 1.5; background: #fff !important; }
+  .badge { display: inline-block; background: #0969da; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 11px; margin-left: 8px; }
+</style>
+</head>
+<body>
+<div id="sidebar">
+  <h1>ศูนย์ซ่อมมือถือรัตภูมิ<br>By ฟู่เฮงโมบาย<br><small style="font-weight:400;color:#57606a">Source Code Index</small></h1>
+  <ul><li><a href="#🖥️-Frontend--หน้าหลัก-React-+-Vite">🖥️ Frontend — หน้าหลัก (React + Vite)</a><ul>
+  <li><a href="#🖥️-Frontend--หน้าหลัก-React-+-Vite-index_html">index.html</a></li>
+  <li><a href="#🖥️-Frontend--หน้าหลัก-React-+-Vite-src-main_tsx">src/main.tsx</a></li>
+  <li><a href="#🖥️-Frontend--หน้าหลัก-React-+-Vite-src-App_tsx">src/App.tsx</a></li>
+  <li><a href="#🖥️-Frontend--หน้าหลัก-React-+-Vite-src-index_css">src/index.css</a></li>
+</ul></li>
+<li><a href="#📄-หน้าต่างๆ-Pages">📄 หน้าต่างๆ (Pages)</a><ul>
+  <li><a href="#📄-หน้าต่างๆ-Pages-pages-login_tsx">pages/login.tsx</a></li>
+  <li><a href="#📄-หน้าต่างๆ-Pages-pages-dashboard_tsx">pages/dashboard.tsx</a></li>
+  <li><a href="#📄-หน้าต่างๆ-Pages-pages-repair-new_tsx">pages/repair-new.tsx</a></li>
+  <li><a href="#📄-หน้าต่างๆ-Pages-pages-repairs-list_tsx">pages/repairs-list.tsx</a></li>
+  <li><a href="#📄-หน้าต่างๆ-Pages-pages-repair-detail_tsx">pages/repair-detail.tsx</a></li>
+  <li><a href="#📄-หน้าต่างๆ-Pages-pages-income-summary_tsx">pages/income-summary.tsx</a></li>
+  <li><a href="#📄-หน้าต่างๆ-Pages-pages-track_tsx">pages/track.tsx</a></li>
+  <li><a href="#📄-หน้าต่างๆ-Pages-pages-settings_tsx">pages/settings.tsx</a></li>
+  <li><a href="#📄-หน้าต่างๆ-Pages-pages-not-found_tsx">pages/not-found.tsx</a></li>
+</ul></li>
+<li><a href="#🧩-Components">🧩 Components</a><ul>
+  <li><a href="#🧩-Components-components-layout_tsx">components/layout.tsx</a></li>
+  <li><a href="#🧩-Components-components-pattern-lock_tsx">components/pattern-lock.tsx</a></li>
+  <li><a href="#🧩-Components-components-pin-pad_tsx">components/pin-pad.tsx</a></li>
+</ul></li>
+<li><a href="#⚙️-Backend--API-Server-Express">⚙️ Backend — API Server (Express)</a><ul>
+  <li><a href="#⚙️-Backend--API-Server-Express-src-index_ts">src/index.ts</a></li>
+  <li><a href="#⚙️-Backend--API-Server-Express-src-app_ts">src/app.ts</a></li>
+  <li><a href="#⚙️-Backend--API-Server-Express-middleware-requireAuth_ts">middleware/requireAuth.ts</a></li>
+  <li><a href="#⚙️-Backend--API-Server-Express-routes-index_ts">routes/index.ts</a></li>
+  <li><a href="#⚙️-Backend--API-Server-Express-routes-auth_ts">routes/auth.ts</a></li>
+  <li><a href="#⚙️-Backend--API-Server-Express-routes-repairs_ts">routes/repairs.ts</a></li>
+  <li><a href="#⚙️-Backend--API-Server-Express-routes-track_ts">routes/track.ts</a></li>
+  <li><a href="#⚙️-Backend--API-Server-Express-routes-health_ts">routes/health.ts</a></li>
+  <li><a href="#⚙️-Backend--API-Server-Express-lib-logger_ts">lib/logger.ts</a></li>
+</ul></li>
+<li><a href="#🗄️-Database-Schema-Drizzle-ORM">🗄️ Database Schema (Drizzle ORM)</a><ul>
+  <li><a href="#🗄️-Database-Schema-Drizzle-ORM-index_ts">index.ts</a></li>
+  <li><a href="#🗄️-Database-Schema-Drizzle-ORM-schema-index_ts">schema/index.ts</a></li>
+  <li><a href="#🗄️-Database-Schema-Drizzle-ORM-schema-repairs_ts">schema/repairs.ts</a></li>
+  <li><a href="#🗄️-Database-Schema-Drizzle-ORM-schema-settings_ts">schema/settings.ts</a></li>
+</ul></li>
+<li><a href="#📐-API-Spec">📐 API Spec</a><ul>
+  <li><a href="#📐-API-Spec-openapi_yaml">openapi.yaml</a></li>
+</ul></li></ul>
+</div>
+<div id="content">
+  <h1 style="font-size:22px;margin-bottom:4px">📱 ศูนย์ซ่อมมือถือรัตภูมิ — Source Code</h1>
+  <p style="color:#57606a;margin-bottom:32px;font-size:14px">By ฟู่เฮงโมบาย &nbsp;|&nbsp; Stack: React + Vite · Express · PostgreSQL · Drizzle ORM</p>
+  <h2 id="🖥️-Frontend--หน้าหลัก-React-+-Vite">🖥️ Frontend — หน้าหลัก (React + Vite)</h2>
+<div class="file-block" id="🖥️-Frontend--หน้าหลัก-React-+-Vite-index_html">
+  <div class="file-header">📄 index.html</div>
+  <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+  &lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot; /&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0, maximum-scale=1&quot; /&gt;
+    &lt;title&gt;ศูนย์ซ่อมมือถือรัตภูมิ&lt;/title&gt;
+    &lt;meta name=&quot;description&quot; content=&quot;ศูนย์ซ่อมมือถือรัตภูมิ — built on Replit. Update this description to reflect the app.&quot; /&gt;
+    &lt;meta name=&quot;robots&quot; content=&quot;index, follow&quot; /&gt;
+    &lt;meta property=&quot;og:title&quot; content=&quot;ศูนย์ซ่อมมือถือรัตภูมิ&quot; /&gt;
+    &lt;meta property=&quot;og:description&quot; content=&quot;ศูนย์ซ่อมมือถือรัตภูมิ — built on Replit. Update this description to reflect the app.&quot; /&gt;
+    &lt;meta property=&quot;og:type&quot; content=&quot;website&quot; /&gt;
+    &lt;meta name=&quot;twitter:card&quot; content=&quot;summary_large_image&quot; /&gt;
+    &lt;meta name=&quot;twitter:title&quot; content=&quot;ศูนย์ซ่อมมือถือรัตภูมิ&quot; /&gt;
+    &lt;meta name=&quot;twitter:description&quot; content=&quot;ศูนย์ซ่อมมือถือรัตภูมิ — built on Replit. Update this description to reflect the app.&quot; /&gt;
+    &lt;link rel=&quot;icon&quot; type=&quot;image/svg+xml&quot; href=&quot;/favicon.svg&quot; /&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div id=&quot;root&quot;&gt;&lt;/div&gt;
+    &lt;script type=&quot;module&quot; src=&quot;/src/main.tsx&quot;&gt;&lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+</div>
+
+<div class="file-block" id="🖥️-Frontend--หน้าหลัก-React-+-Vite-src-main_tsx">
+  <div class="file-header">📄 src/main.tsx</div>
+  <pre><code class="language-typescript">import { createRoot } from &quot;react-dom/client&quot;;
+import App from &quot;./App&quot;;
+import &quot;./index.css&quot;;
+
+createRoot(document.getElementById(&quot;root&quot;)!).render(&lt;App /&gt;);
+</code></pre>
+</div>
+
+<div class="file-block" id="🖥️-Frontend--หน้าหลัก-React-+-Vite-src-App_tsx">
+  <div class="file-header">📄 src/App.tsx</div>
+  <pre><code class="language-typescript">import { Switch, Route, Router as WouterRouter, useLocation } from &quot;wouter&quot;;
+import { QueryClient, QueryClientProvider } from &quot;@tanstack/react-query&quot;;
+import { Toaster } from &quot;@/components/ui/toaster&quot;;
+import { TooltipProvider } from &quot;@/components/ui/tooltip&quot;;
+import { Layout } from &quot;@/components/layout&quot;;
+import Dashboard from &quot;@/pages/dashboard&quot;;
+import RepairsList from &quot;@/pages/repairs-list&quot;;
+import RepairNew from &quot;@/pages/repair-new&quot;;
+import RepairDetail from &quot;@/pages/repair-detail&quot;;
+import IncomeSummary from &quot;@/pages/income-summary&quot;;
+import TrackPage from &quot;@/pages/track&quot;;
+import LoginPage from &quot;@/pages/login&quot;;
+import SettingsPage from &quot;@/pages/settings&quot;;
+import { useState, useEffect } from &quot;react&quot;;
+
+const queryClient = new QueryClient();
+
+function AppRouter() {
+  const [location] = useLocation();
+  const [authState, setAuthState] = useState&lt;&quot;loading&quot; | &quot;logged-in&quot; | &quot;logged-out&quot;&gt;(&quot;loading&quot;);
+
+  const isPublicTrack = location === &quot;/track&quot;;
+
+  // Check auth on mount (skip for public pages)
+  useEffect(() =&gt; {
+    if (isPublicTrack) {
+      setAuthState(&quot;logged-in&quot;); // Don&#x27;t gate public page
+      return;
+    }
+    fetch(&quot;/api/auth/me&quot;, { credentials: &quot;include&quot; })
+      .then((r) =&gt; {
+        setAuthState(r.ok ? &quot;logged-in&quot; : &quot;logged-out&quot;);
+      })
+      .catch(() =&gt; setAuthState(&quot;logged-out&quot;));
+  }, [isPublicTrack]);
+
+  // Public track page — no auth needed
+  if (isPublicTrack) {
+    return (
+      &lt;Switch&gt;
+        &lt;Route path=&quot;/track&quot; component={TrackPage} /&gt;
+      &lt;/Switch&gt;
+    );
+  }
+
+  // Still checking auth
+  if (authState === &quot;loading&quot;) {
+    return (
+      &lt;div className=&quot;min-h-screen flex items-center justify-center&quot;&gt;
+        &lt;span className=&quot;w-8 h-8 border-4 border-primary/30 border-t-primary rounded-full animate-spin&quot; /&gt;
+      &lt;/div&gt;
+    );
+  }
+
+  // Not logged in — show login page
+  if (authState === &quot;logged-out&quot;) {
+    return &lt;LoginPage onLogin={() =&gt; setAuthState(&quot;logged-in&quot;)} /&gt;;
+  }
+
+  // Logged in — show management app
+  return (
+    &lt;Layout onLogout={() =&gt; setAuthState(&quot;logged-out&quot;)}&gt;
+      &lt;Switch&gt;
+        &lt;Route path=&quot;/&quot; component={Dashboard} /&gt;
+        &lt;Route path=&quot;/repairs&quot; component={RepairsList} /&gt;
+        &lt;Route path=&quot;/repairs/new&quot; component={RepairNew} /&gt;
+        &lt;Route path=&quot;/repairs/:id&quot; component={RepairDetail} /&gt;
+        &lt;Route path=&quot;/income&quot; component={IncomeSummary} /&gt;
+        &lt;Route path=&quot;/settings&quot; component={SettingsPage} /&gt;
+        &lt;Route&gt;
+          &lt;div className=&quot;flex flex-col items-center justify-center min-h-[50vh]&quot;&gt;
+            &lt;h1 className=&quot;text-2xl font-bold&quot;&gt;404 - ไม่พบหน้า&lt;/h1&gt;
+            &lt;p className=&quot;text-muted-foreground&quot;&gt;ไม่พบหน้าที่คุณกำลังค้นหา&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/Route&gt;
+      &lt;/Switch&gt;
+    &lt;/Layout&gt;
+  );
+}
+
+function App() {
+  return (
+    &lt;QueryClientProvider client={queryClient}&gt;
+      &lt;TooltipProvider&gt;
+        &lt;WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, &quot;&quot;)}&gt;
+          &lt;AppRouter /&gt;
+        &lt;/WouterRouter&gt;
+        &lt;Toaster /&gt;
+      &lt;/TooltipProvider&gt;
+    &lt;/QueryClientProvider&gt;
+  );
+}
+
+export default App;
+</code></pre>
+</div>
+
+<div class="file-block" id="🖥️-Frontend--หน้าหลัก-React-+-Vite-src-index_css">
+  <div class="file-header">📄 src/index.css</div>
+  <pre><code class="language-css">@import &quot;tailwindcss&quot;;
+@import &quot;tw-animate-css&quot;;
+@plugin &quot;@tailwindcss/typography&quot;;
+
+@custom-variant dark (&amp;:is(.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-card-border: hsl(var(--card-border));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-popover-border: hsl(var(--popover-border));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-primary-border: var(--primary-border);
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-secondary-border: var(--secondary-border);
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-muted-border: var(--muted-border);
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-accent-border: var(--accent-border);
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-destructive-border: var(--destructive-border);
+
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-primary-border: var(--sidebar-primary-border);
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-accent-border: var(--sidebar-accent-border);
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+
+  --font-sans: &#x27;Inter&#x27;, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --background: 40 33% 98%;
+  --foreground: 20 14% 15%;
+  --border: 30 20% 85%;
+  --input: 30 20% 85%;
+  --ring: 24 95% 53%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 20 14% 15%;
+  --card-border: 30 20% 85%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 20 14% 15%;
+  --popover-border: 30 20% 85%;
+  
+  /* Amber / Orange primary */
+  --primary: 24 95% 53%;
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 30 20% 90%;
+  --secondary-foreground: 20 14% 15%;
+  
+  --muted: 30 20% 92%;
+  --muted-foreground: 25 10% 40%;
+  
+  --accent: 35 100% 95%;
+  --accent-foreground: 24 95% 30%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --sidebar: 0 0% 100%;
+  --sidebar-foreground: 20 14% 15%;
+  --sidebar-border: 30 20% 85%;
+  --sidebar-primary: 24 95% 53%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 35 100% 95%;
+  --sidebar-accent-foreground: 24 95% 30%;
+  --sidebar-ring: 24 95% 53%;
+
+  --radius: 0.5rem;
+
+  --chart-1: 24 95% 53%;
+  --chart-2: 45 93% 47%;
+  --chart-3: 12 76% 61%;
+  --chart-4: 160 84% 39%;
+  --chart-5: 220 70% 50%;
+}
+
+.dark {
+  --background: 20 14% 10%;
+  --foreground: 40 33% 90%;
+  --border: 20 14% 20%;
+  --input: 20 14% 20%;
+  --ring: 24 95% 53%;
+  
+  --card: 20 14% 13%;
+  --card-foreground: 40 33% 90%;
+  --card-border: 20 14% 20%;
+  
+  --popover: 20 14% 13%;
+  --popover-foreground: 40 33% 90%;
+  --popover-border: 20 14% 20%;
+  
+  --primary: 24 95% 53%;
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 20 14% 20%;
+  --secondary-foreground: 40 33% 90%;
+  
+  --muted: 20 14% 18%;
+  --muted-foreground: 30 15% 65%;
+  
+  --accent: 24 50% 20%;
+  --accent-foreground: 24 95% 80%;
+  
+  --destructive: 0 62% 30%;
+  --destructive-foreground: 0 0% 100%;
+
+  --sidebar: 20 14% 13%;
+  --sidebar-foreground: 40 33% 90%;
+  --sidebar-border: 20 14% 20%;
+  --sidebar-primary: 24 95% 53%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 24 50% 20%;
+  --sidebar-accent-foreground: 24 95% 80%;
+  --sidebar-ring: 24 95% 53%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+    font-family: &#x27;Sarabun&#x27;, &#x27;Tahoma&#x27;, sans-serif !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  /* Hide everything except the slip */
+  header, nav, aside, footer,
+  [data-sidebar], [data-layout-sidebar] {
+    display: none !important;
+  }
+  /* Main content area: remove padding/margin when printing */
+  main, [data-main-content] {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  /* Ensure the slip fills the page */
+  .print-only {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  @page {
+    size: A5 portrait;
+    margin: 1cm 1.2cm;
+  }
+}
+</code></pre>
+</div><h2 id="📄-หน้าต่างๆ-Pages">📄 หน้าต่างๆ (Pages)</h2>
+<div class="file-block" id="📄-หน้าต่างๆ-Pages-pages-login_tsx">
+  <div class="file-header">📄 pages/login.tsx</div>
+  <pre><code class="language-typescript">import { useState } from &quot;react&quot;;
+import { Smartphone, Lock, User, Eye, EyeOff } from &quot;lucide-react&quot;;
+import { Button } from &quot;@/components/ui/button&quot;;
+import { Input } from &quot;@/components/ui/input&quot;;
+
+interface LoginPageProps {
+  onLogin: () =&gt; void;
+}
+
+export default function LoginPage({ onLogin }: LoginPageProps) {
+  const [username, setUsername] = useState(&quot;&quot;);
+  const [password, setPassword] = useState(&quot;&quot;);
+  const [showPassword, setShowPassword] = useState(false);
+  const [error, setError] = useState(&quot;&quot;);
+  const [loading, setLoading] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) =&gt; {
+    e.preventDefault();
+    setError(&quot;&quot;);
+    setLoading(true);
+
+    try {
+      const res = await fetch(&quot;/api/auth/login&quot;, {
+        method: &quot;POST&quot;,
+        headers: { &quot;Content-Type&quot;: &quot;application/json&quot; },
+        credentials: &quot;include&quot;,
+        body: JSON.stringify({ username, password }),
+      });
+
+      if (res.ok) {
+        onLogin();
+      } else {
+        const data = await res.json();
+        setError(data.error || &quot;เข้าสู่ระบบไม่สำเร็จ&quot;);
+      }
+    } catch {
+      setError(&quot;เกิดข้อผิดพลาด กรุณาลองใหม่&quot;);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    &lt;div
+      className=&quot;min-h-screen flex flex-col items-center justify-center px-4&quot;
+      style={{ background: &quot;linear-gradient(135deg, #fff7ed 0%, #fef3c7 50%, #fff7ed 100%)&quot; }}
+    &gt;
+      {/* Logo */}
+      &lt;div className=&quot;text-center mb-8&quot;&gt;
+        &lt;div
+          className=&quot;inline-flex items-center justify-center w-20 h-20 rounded-2xl mb-4 shadow-lg&quot;
+          style={{ background: &quot;linear-gradient(135deg, #ea580c, #f97316)&quot; }}
+        &gt;
+          &lt;Smartphone className=&quot;h-10 w-10 text-white&quot; /&gt;
+        &lt;/div&gt;
+        &lt;h1 className=&quot;text-2xl font-bold text-foreground&quot;&gt;ศูนย์ซ่อมมือถือรัตภูมิ&lt;/h1&gt;
+        &lt;p className=&quot;text-muted-foreground text-sm mt-1&quot;&gt;By ฟู่เฮงโมบาย&lt;/p&gt;
+      &lt;/div&gt;
+
+      {/* Login Card */}
+      &lt;div className=&quot;w-full max-w-sm bg-white rounded-2xl shadow-xl p-8&quot;&gt;
+        &lt;h2 className=&quot;text-lg font-bold mb-1 text-center&quot;&gt;เข้าสู่ระบบหลังบ้าน&lt;/h2&gt;
+        &lt;p className=&quot;text-sm text-muted-foreground text-center mb-6&quot;&gt;สำหรับเจ้าของร้านและผู้ดูแลระบบ&lt;/p&gt;
+
+        &lt;form onSubmit={handleSubmit} className=&quot;space-y-4&quot;&gt;
+          &lt;div className=&quot;space-y-1&quot;&gt;
+            &lt;label className=&quot;text-sm font-medium&quot;&gt;ชื่อผู้ใช้&lt;/label&gt;
+            &lt;div className=&quot;relative&quot;&gt;
+              &lt;User className=&quot;absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground&quot; /&gt;
+              &lt;Input
+                value={username}
+                onChange={(e) =&gt; setUsername(e.target.value)}
+                placeholder=&quot;ชื่อผู้ใช้&quot;
+                className=&quot;pl-9 h-11&quot;
+                autoComplete=&quot;username&quot;
+                required
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div className=&quot;space-y-1&quot;&gt;
+            &lt;label className=&quot;text-sm font-medium&quot;&gt;รหัสผ่าน&lt;/label&gt;
+            &lt;div className=&quot;relative&quot;&gt;
+              &lt;Lock className=&quot;absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground&quot; /&gt;
+              &lt;Input
+                type={showPassword ? &quot;text&quot; : &quot;password&quot;}
+                value={password}
+                onChange={(e) =&gt; setPassword(e.target.value)}
+                placeholder=&quot;รหัสผ่าน&quot;
+                className=&quot;pl-9 pr-10 h-11&quot;
+                autoComplete=&quot;current-password&quot;
+                required
+              /&gt;
+              &lt;button
+                type=&quot;button&quot;
+                onClick={() =&gt; setShowPassword(!showPassword)}
+                className=&quot;absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors&quot;
+              &gt;
+                {showPassword ? &lt;EyeOff className=&quot;h-4 w-4&quot; /&gt; : &lt;Eye className=&quot;h-4 w-4&quot; /&gt;}
+              &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          {error &amp;&amp; (
+            &lt;div className=&quot;bg-red-50 border border-red-200 rounded-lg px-4 py-2 text-red-600 text-sm text-center&quot;&gt;
+              {error}
+            &lt;/div&gt;
+          )}
+
+          &lt;Button
+            type=&quot;submit&quot;
+            className=&quot;w-full h-11 text-base font-semibold&quot;
+            disabled={loading}
+          &gt;
+            {loading ? (
+              &lt;span className=&quot;flex items-center gap-2&quot;&gt;
+                &lt;span className=&quot;w-4 h-4 border-2 border-white/40 border-t-white rounded-full animate-spin&quot; /&gt;
+                กำลังเข้าสู่ระบบ...
+              &lt;/span&gt;
+            ) : (
+              &quot;เข้าสู่ระบบ&quot;
+            )}
+          &lt;/Button&gt;
+        &lt;/form&gt;
+
+        &lt;div className=&quot;mt-6 pt-4 border-t text-center&quot;&gt;
+          &lt;a
+            href=&quot;/track&quot;
+            className=&quot;text-sm text-muted-foreground hover:text-primary transition-colors&quot;
+          &gt;
+            ลูกค้าตรวจสอบสถานะซ่อม →
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;p className=&quot;mt-6 text-xs text-muted-foreground&quot;&gt;ระบบจัดการร้านซ่อมมือถือ&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="📄-หน้าต่างๆ-Pages-pages-dashboard_tsx">
+  <div class="file-header">📄 pages/dashboard.tsx</div>
+  <pre><code class="language-typescript">import { useGetRepairStats, useListRepairs } from &quot;@workspace/api-client-react&quot;;
+import { Card, CardContent, CardHeader, CardTitle } from &quot;@/components/ui/card&quot;;
+import { Wrench, CircleDollarSign, Clock, CheckCircle2 } from &quot;lucide-react&quot;;
+import { Link } from &quot;wouter&quot;;
+import { STATUS_MAP } from &quot;@/lib/constants&quot;;
+import { Skeleton } from &quot;@/components/ui/skeleton&quot;;
+
+export default function Dashboard() {
+  const { data: stats, isLoading: statsLoading } = useGetRepairStats();
+  const { data: recentRepairs, isLoading: repairsLoading } = useListRepairs();
+
+  return (
+    &lt;div className=&quot;p-4 sm:p-6 space-y-6 max-w-7xl mx-auto&quot;&gt;
+      &lt;div className=&quot;flex flex-col sm:flex-row sm:items-center justify-between gap-4&quot;&gt;
+        &lt;h1 className=&quot;text-2xl font-bold tracking-tight&quot;&gt;ภาพรวม (Dashboard)&lt;/h1&gt;
+        &lt;Link href=&quot;/repairs/new&quot;&gt;
+          &lt;div className=&quot;inline-flex h-10 items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 cursor-pointer&quot;&gt;
+            + รับเครื่องซ่อมใหม่
+          &lt;/div&gt;
+        &lt;/Link&gt;
+      &lt;/div&gt;
+
+      &lt;div className=&quot;grid gap-4 sm:gap-6 grid-cols-2 lg:grid-cols-4&quot;&gt;
+        &lt;Card className=&quot;shadow-sm border-l-4 border-l-primary&quot;&gt;
+          &lt;CardHeader className=&quot;flex flex-row items-center justify-between space-y-0 pb-2&quot;&gt;
+            &lt;CardTitle className=&quot;text-sm font-medium text-muted-foreground&quot;&gt;รับงานวันนี้&lt;/CardTitle&gt;
+            &lt;Wrench className=&quot;h-4 w-4 text-primary&quot; /&gt;
+          &lt;/CardHeader&gt;
+          &lt;CardContent&gt;
+            {statsLoading ? &lt;Skeleton className=&quot;h-8 w-20&quot; /&gt; : (
+              &lt;div className=&quot;text-2xl font-bold text-foreground&quot;&gt;{stats?.todayCount || 0}&lt;/div&gt;
+            )}
+          &lt;/CardContent&gt;
+        &lt;/Card&gt;
+        &lt;Card className=&quot;shadow-sm border-l-4 border-l-green-500&quot;&gt;
+          &lt;CardHeader className=&quot;flex flex-row items-center justify-between space-y-0 pb-2&quot;&gt;
+            &lt;CardTitle className=&quot;text-sm font-medium text-muted-foreground&quot;&gt;รายรับวันนี้&lt;/CardTitle&gt;
+            &lt;CircleDollarSign className=&quot;h-4 w-4 text-green-500&quot; /&gt;
+          &lt;/CardHeader&gt;
+          &lt;CardContent&gt;
+            {statsLoading ? &lt;Skeleton className=&quot;h-8 w-24&quot; /&gt; : (
+              &lt;div className=&quot;text-2xl font-bold text-foreground&quot;&gt;฿{stats?.todayRevenue?.toLocaleString() || 0}&lt;/div&gt;
+            )}
+          &lt;/CardContent&gt;
+        &lt;/Card&gt;
+        &lt;Card className=&quot;shadow-sm border-l-4 border-l-amber-500&quot;&gt;
+          &lt;CardHeader className=&quot;flex flex-row items-center justify-between space-y-0 pb-2&quot;&gt;
+            &lt;CardTitle className=&quot;text-sm font-medium text-muted-foreground&quot;&gt;งานรอดำเนินการ&lt;/CardTitle&gt;
+            &lt;Clock className=&quot;h-4 w-4 text-amber-500&quot; /&gt;
+          &lt;/CardHeader&gt;
+          &lt;CardContent&gt;
+            {statsLoading ? &lt;Skeleton className=&quot;h-8 w-20&quot; /&gt; : (
+              &lt;div className=&quot;text-2xl font-bold text-foreground&quot;&gt;{stats?.pendingCount || 0}&lt;/div&gt;
+            )}
+          &lt;/CardContent&gt;
+        &lt;/Card&gt;
+        &lt;Card className=&quot;shadow-sm border-l-4 border-l-blue-500&quot;&gt;
+          &lt;CardHeader className=&quot;flex flex-row items-center justify-between space-y-0 pb-2&quot;&gt;
+            &lt;CardTitle className=&quot;text-sm font-medium text-muted-foreground&quot;&gt;ซ่อมเสร็จทั้งหมด&lt;/CardTitle&gt;
+            &lt;CheckCircle2 className=&quot;h-4 w-4 text-blue-500&quot; /&gt;
+          &lt;/CardHeader&gt;
+          &lt;CardContent&gt;
+            {statsLoading ? &lt;Skeleton className=&quot;h-8 w-20&quot; /&gt; : (
+              &lt;div className=&quot;text-2xl font-bold text-foreground&quot;&gt;{stats?.byStatus?.[&#x27;repaired&#x27;] || 0}&lt;/div&gt;
+            )}
+          &lt;/CardContent&gt;
+        &lt;/Card&gt;
+      &lt;/div&gt;
+
+      &lt;div className=&quot;grid gap-6 md:grid-cols-2&quot;&gt;
+        &lt;Card className=&quot;shadow-sm flex flex-col&quot;&gt;
+          &lt;CardHeader&gt;
+            &lt;CardTitle&gt;สถานะงานซ่อม&lt;/CardTitle&gt;
+          &lt;/CardHeader&gt;
+          &lt;CardContent className=&quot;flex-1 flex items-center justify-center min-h-[200px]&quot;&gt;
+            {statsLoading ? &lt;Skeleton className=&quot;w-full h-full&quot; /&gt; : (
+              &lt;div className=&quot;w-full space-y-4&quot;&gt;
+                {Object.entries(STATUS_MAP).map(([key, config]) =&gt; {
+                  const count = stats?.byStatus?.[key] || 0;
+                  if (count === 0) return null;
+                  const total = stats?.total || 1;
+                  const percentage = Math.round((count / total) * 100);
+                  return (
+                    &lt;div key={key} className=&quot;space-y-1&quot;&gt;
+                      &lt;div className=&quot;flex items-center justify-between text-sm&quot;&gt;
+                        &lt;span className=&quot;font-medium&quot;&gt;{config.label}&lt;/span&gt;
+                        &lt;span className=&quot;text-muted-foreground&quot;&gt;{count} ({percentage}%)&lt;/span&gt;
+                      &lt;/div&gt;
+                      &lt;div className=&quot;h-2 w-full bg-secondary rounded-full overflow-hidden&quot;&gt;
+                        &lt;div className={`h-full ${config.color.split(&#x27; &#x27;)[0]}`} style={{ width: `${percentage}%` }} /&gt;
+                      &lt;/div&gt;
+                    &lt;/div&gt;
+                  );
+                })}
+                {stats?.total === 0 &amp;&amp; (
+                  &lt;div className=&quot;text-center text-muted-foreground py-8&quot;&gt;ไม่มีข้อมูล&lt;/div&gt;
+                )}
+              &lt;/div&gt;
+            )}
+          &lt;/CardContent&gt;
+        &lt;/Card&gt;
+
+        &lt;Card className=&quot;shadow-sm flex flex-col&quot;&gt;
+          &lt;CardHeader className=&quot;flex flex-row items-center justify-between&quot;&gt;
+            &lt;CardTitle&gt;รายการล่าสุด&lt;/CardTitle&gt;
+            &lt;Link href=&quot;/repairs&quot; className=&quot;text-sm text-primary hover:underline&quot;&gt;ดูทั้งหมด&lt;/Link&gt;
+          &lt;/CardHeader&gt;
+          &lt;CardContent className=&quot;p-0&quot;&gt;
+            {repairsLoading ? (
+              &lt;div className=&quot;p-6 space-y-4&quot;&gt;
+                {[1,2,3].map(i =&gt; &lt;Skeleton key={i} className=&quot;h-16 w-full&quot; /&gt;)}
+              &lt;/div&gt;
+            ) : (
+              &lt;div className=&quot;divide-y&quot;&gt;
+                {recentRepairs?.slice(0, 5).map(repair =&gt; {
+                  const statusConfig = STATUS_MAP[repair.status] || { label: repair.status, color: &quot;bg-gray-100 text-gray-800&quot; };
+                  return (
+                    &lt;Link key={repair.id} href={`/repairs/${repair.id}`}&gt;
+                      &lt;div className=&quot;flex items-center justify-between p-4 hover:bg-muted/50 transition-colors cursor-pointer&quot;&gt;
+                        &lt;div className=&quot;space-y-1&quot;&gt;
+                          &lt;p className=&quot;font-medium leading-none text-foreground&quot;&gt;{repair.jobNumber} - {repair.customerName}&lt;/p&gt;
+                          &lt;p className=&quot;text-sm text-muted-foreground&quot;&gt;{repair.phoneModel}&lt;/p&gt;
+                        &lt;/div&gt;
+                        &lt;div className=&quot;flex flex-col items-end gap-2&quot;&gt;
+                          &lt;span className={`px-2.5 py-0.5 rounded-full text-xs font-medium border ${statusConfig.color}`}&gt;
+                            {statusConfig.label}
+                          &lt;/span&gt;
+                          &lt;span className=&quot;text-sm font-medium&quot;&gt;฿{repair.price?.toLocaleString() || &#x27;-&#x27;}&lt;/span&gt;
+                        &lt;/div&gt;
+                      &lt;/div&gt;
+                    &lt;/Link&gt;
+                  );
+                })}
+                {(!recentRepairs || recentRepairs.length === 0) &amp;&amp; (
+                  &lt;div className=&quot;text-center text-muted-foreground p-8&quot;&gt;ไม่มีรายการล่าสุด&lt;/div&gt;
+                )}
+              &lt;/div&gt;
+            )}
+          &lt;/CardContent&gt;
+        &lt;/Card&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="📄-หน้าต่างๆ-Pages-pages-repair-new_tsx">
+  <div class="file-header">📄 pages/repair-new.tsx</div>
+  <pre><code class="language-typescript">import { useCreateRepair, getListRepairsQueryKey, getGetRepairStatsQueryKey, RepairInput } from &quot;@workspace/api-client-react&quot;;
+import { useForm } from &quot;react-hook-form&quot;;
+import { zodResolver } from &quot;@hookform/resolvers/zod&quot;;
+import * as z from &quot;zod&quot;;
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from &quot;@/components/ui/form&quot;;
+import { Input } from &quot;@/components/ui/input&quot;;
+import { Button } from &quot;@/components/ui/button&quot;;
+import { Textarea } from &quot;@/components/ui/textarea&quot;;
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from &quot;@/components/ui/select&quot;;
+import { useLocation } from &quot;wouter&quot;;
+import { STATUS_MAP, LOCK_TYPES } from &quot;@/lib/constants&quot;;
+import { Card, CardContent, CardHeader, CardTitle } from &quot;@/components/ui/card&quot;;
+import { ArrowLeft, Loader2, Save } from &quot;lucide-react&quot;;
+import { useQueryClient } from &quot;@tanstack/react-query&quot;;
+import { useToast } from &quot;@/hooks/use-toast&quot;;
+import { PatternLock } from &quot;@/components/pattern-lock&quot;;
+import { PinPad } from &quot;@/components/pin-pad&quot;;
+import { useState } from &quot;react&quot;;
+import { Checkbox } from &quot;@/components/ui/checkbox&quot;;
+
+const formSchema = z.object({
+  customerName: z.string().min(1, &quot;กรุณากรอกชื่อลูกค้า&quot;),
+  customerPhone: z.string().optional(),
+  phoneModel: z.string().min(1, &quot;กรุณากรอกรุ่นมือถือ&quot;),
+  imei: z.string().optional(),
+  lockType: z.string().default(&quot;none&quot;),
+  lockCode: z.string().optional(),
+  symptoms: z.string().min(1, &quot;กรุณากรอกอาการเสีย&quot;),
+  parts: z.string().optional(),
+  repairDetail: z.string().optional(),
+  cost: z.coerce.number().min(0).optional(),
+  price: z.coerce.number().min(0).optional().nullable(),
+  priceUnknown: z.boolean().optional(),
+  status: z.string().default(&quot;received&quot;),
+  technicianNote: z.string().optional(),
+});
+
+export default function RepairNew() {
+  const [, setLocation] = useLocation();
+  const queryClient = useQueryClient();
+  const { toast } = useToast();
+  
+  const form = useForm&lt;z.infer&lt;typeof formSchema&gt;&gt;({
+    resolver: zodResolver(formSchema),
+    defaultValues: {
+      customerName: &quot;&quot;,
+      customerPhone: &quot;&quot;,
+      phoneModel: &quot;&quot;,
+      imei: &quot;&quot;,
+      lockType: &quot;none&quot;,
+      lockCode: &quot;&quot;,
+      symptoms: &quot;&quot;,
+      parts: &quot;&quot;,
+      repairDetail: &quot;&quot;,
+      cost: 0,
+      price: 0,
+      priceUnknown: false,
+      status: &quot;received&quot;,
+      technicianNote: &quot;&quot;,
+    },
+  });
+
+  const createRepair = useCreateRepair();
+  const lockType = form.watch(&quot;lockType&quot;);
+
+  const priceUnknown = form.watch(&quot;priceUnknown&quot;);
+
+  const onSubmit = (values: z.infer&lt;typeof formSchema&gt;) =&gt; {
+    const submitData: RepairInput = {
+      ...values,
+      price: values.priceUnknown ? undefined : (values.price ?? undefined),
+    };
+    createRepair.mutate(
+      { data: submitData },
+      {
+        onSuccess: (data) =&gt; {
+          queryClient.invalidateQueries({ queryKey: getListRepairsQueryKey() });
+          queryClient.invalidateQueries({ queryKey: getGetRepairStatsQueryKey() });
+          toast({ title: &quot;บันทึกสำเร็จ&quot;, description: &quot;เพิ่มรายการรับซ่อมเรียบร้อยแล้ว&quot; });
+          setLocation(`/repairs/${data.id}`);
+        },
+        onError: () =&gt; {
+          toast({ title: &quot;เกิดข้อผิดพลาด&quot;, description: &quot;ไม่สามารถบันทึกข้อมูลได้&quot;, variant: &quot;destructive&quot; });
+        }
+      }
+    );
+  };
+
+  return (
+    &lt;div className=&quot;p-4 sm:p-6 max-w-3xl mx-auto pb-24&quot;&gt;
+      &lt;div className=&quot;flex items-center gap-4 mb-6&quot;&gt;
+        &lt;Button variant=&quot;ghost&quot; size=&quot;icon&quot; onClick={() =&gt; setLocation(&quot;/repairs&quot;)}&gt;
+          &lt;ArrowLeft className=&quot;h-5 w-5&quot; /&gt;
+        &lt;/Button&gt;
+        &lt;h1 className=&quot;text-2xl font-bold tracking-tight&quot;&gt;รับเครื่องซ่อมใหม่&lt;/h1&gt;
+      &lt;/div&gt;
+
+      &lt;Form {...form}&gt;
+        &lt;form onSubmit={form.handleSubmit(onSubmit)} className=&quot;space-y-6&quot;&gt;
+          &lt;Card&gt;
+            &lt;CardHeader&gt;
+              &lt;CardTitle className=&quot;text-lg&quot;&gt;ข้อมูลลูกค้า&lt;/CardTitle&gt;
+            &lt;/CardHeader&gt;
+            &lt;CardContent className=&quot;grid gap-4 sm:grid-cols-2&quot;&gt;
+              &lt;FormField
+                control={form.control}
+                name=&quot;customerName&quot;
+                render={({ field }) =&gt; (
+                  &lt;FormItem&gt;
+                    &lt;FormLabel&gt;ชื่อลูกค้า *&lt;/FormLabel&gt;
+                    &lt;FormControl&gt;
+                      &lt;Input placeholder=&quot;ชื่อ-นามสกุล&quot; {...field} /&gt;
+                    &lt;/FormControl&gt;
+                    &lt;FormMessage /&gt;
+                  &lt;/FormItem&gt;
+                )}
+              /&gt;
+              &lt;FormField
+                control={form.control}
+                name=&quot;customerPhone&quot;
+                render={({ field }) =&gt; (
+                  &lt;FormItem&gt;
+                    &lt;FormLabel&gt;เบอร์โทรศัพท์&lt;/FormLabel&gt;
+                    &lt;FormControl&gt;
+                      &lt;Input placeholder=&quot;08xxxxxxxx&quot; {...field} /&gt;
+                    &lt;/FormControl&gt;
+                    &lt;FormMessage /&gt;
+                  &lt;/FormItem&gt;
+                )}
+              /&gt;
+            &lt;/CardContent&gt;
+          &lt;/Card&gt;
+
+          &lt;Card&gt;
+            &lt;CardHeader&gt;
+              &lt;CardTitle className=&quot;text-lg&quot;&gt;ข้อมูลอุปกรณ์และอาการเสีย&lt;/CardTitle&gt;
+            &lt;/CardHeader&gt;
+            &lt;CardContent className=&quot;grid gap-4 sm:grid-cols-2&quot;&gt;
+              &lt;FormField
+                control={form.control}
+                name=&quot;phoneModel&quot;
+                render={({ field }) =&gt; (
+                  &lt;FormItem&gt;
+                    &lt;FormLabel&gt;รุ่นมือถือ *&lt;/FormLabel&gt;
+                    &lt;FormControl&gt;
+                      &lt;Input placeholder=&quot;เช่น iPhone 13 Pro Max&quot; {...field} /&gt;
+                    &lt;/FormControl&gt;
+                    &lt;FormMessage /&gt;
+                  &lt;/FormItem&gt;
+                )}
+              /&gt;
+              &lt;FormField
+                control={form.control}
+                name=&quot;imei&quot;
+                render={({ field }) =&gt; (
+                  &lt;FormItem&gt;
+                    &lt;FormLabel&gt;IMEI / Serial Number&lt;/FormLabel&gt;
+                    &lt;FormControl&gt;
+                      &lt;Input placeholder=&quot;15 หลัก&quot; {...field} /&gt;
+                    &lt;/FormControl&gt;
+                    &lt;FormMessage /&gt;
+                  &lt;/FormItem&gt;
+                )}
+              /&gt;
+              &lt;div className=&quot;sm:col-span-2 grid gap-4 sm:grid-cols-2 bg-muted/50 p-4 rounded-lg border&quot;&gt;
+                &lt;FormField
+                  control={form.control}
+                  name=&quot;lockType&quot;
+                  render={({ field }) =&gt; (
+                    &lt;FormItem&gt;
+                      &lt;FormLabel&gt;ประเภทการล็อคหน้าจอ&lt;/FormLabel&gt;
+                      &lt;Select onValueChange={(val) =&gt; { field.onChange(val); form.setValue(&quot;lockCode&quot;, &quot;&quot;); }} defaultValue={field.value}&gt;
+                        &lt;FormControl&gt;
+                          &lt;SelectTrigger className=&quot;bg-card&quot;&gt;
+                            &lt;SelectValue placeholder=&quot;เลือกประเภทการล็อค&quot; /&gt;
+                          &lt;/SelectTrigger&gt;
+                        &lt;/FormControl&gt;
+                        &lt;SelectContent&gt;
+                          {LOCK_TYPES.map(type =&gt; (
+                            &lt;SelectItem key={type.value} value={type.value}&gt;{type.label}&lt;/SelectItem&gt;
+                          ))}
+                        &lt;/SelectContent&gt;
+                      &lt;/Select&gt;
+                      &lt;FormMessage /&gt;
+                    &lt;/FormItem&gt;
+                  )}
+                /&gt;
+                
+                {lockType !== &quot;none&quot; &amp;&amp; (
+                  &lt;FormField
+                    control={form.control}
+                    name=&quot;lockCode&quot;
+                    render={({ field }) =&gt; (
+                      &lt;FormItem className=&quot;sm:col-span-2 flex flex-col items-center&quot;&gt;
+                        &lt;FormLabel className=&quot;w-full&quot;&gt;รหัสผ่าน&lt;/FormLabel&gt;
+                        &lt;FormControl&gt;
+                          &lt;div className=&quot;mt-2 w-full flex justify-center&quot;&gt;
+                            {lockType === &quot;pattern&quot; ? (
+                              &lt;PatternLock value={field.value || &quot;&quot;} onChange={field.onChange} /&gt;
+                            ) : (
+                              &lt;PinPad value={field.value || &quot;&quot;} onChange={field.onChange} /&gt;
+                            )}
+                          &lt;/div&gt;
+                        &lt;/FormControl&gt;
+                        &lt;FormMessage /&gt;
+                      &lt;/FormItem&gt;
+                    )}
+                  /&gt;
+                )}
+              &lt;/div&gt;
+
+              &lt;FormField
+                control={form.control}
+                name=&quot;symptoms&quot;
+                render={({ field }) =&gt; (
+                  &lt;FormItem className=&quot;sm:col-span-2&quot;&gt;
+                    &lt;FormLabel&gt;อาการเสีย *&lt;/FormLabel&gt;
+                    &lt;FormControl&gt;
+                      &lt;Textarea placeholder=&quot;ระบุอาการเสียอย่างละเอียด&quot; className=&quot;min-h-[100px]&quot; {...field} /&gt;
+                    &lt;/FormControl&gt;
+                    &lt;FormMessage /&gt;
+                  &lt;/FormItem&gt;
+                )}
+              /&gt;
+            &lt;/CardContent&gt;
+          &lt;/Card&gt;
+
+          &lt;Card&gt;
+            &lt;CardHeader&gt;
+              &lt;CardTitle className=&quot;text-lg&quot;&gt;ข้อมูลการซ่อมและราคา&lt;/CardTitle&gt;
+            &lt;/CardHeader&gt;
+            &lt;CardContent className=&quot;grid gap-4 sm:grid-cols-2&quot;&gt;
+              &lt;FormField
+                control={form.control}
+                name=&quot;status&quot;
+                render={({ field }) =&gt; (
+                  &lt;FormItem&gt;
+                    &lt;FormLabel&gt;สถานะเริ่มต้น&lt;/FormLabel&gt;
+                    &lt;Select onValueChange={field.onChange} defaultValue={field.value}&gt;
+                      &lt;FormControl&gt;
+                        &lt;SelectTrigger&gt;
+                          &lt;SelectValue placeholder=&quot;เลือกสถานะ&quot; /&gt;
+                        &lt;/SelectTrigger&gt;
+                      &lt;/FormControl&gt;
+                      &lt;SelectContent&gt;
+                        {Object.entries(STATUS_MAP).map(([key, config]) =&gt; (
+                          &lt;SelectItem key={key} value={key}&gt;{config.label}&lt;/SelectItem&gt;
+                        ))}
+                      &lt;/SelectContent&gt;
+                    &lt;/Select&gt;
+                    &lt;FormMessage /&gt;
+                  &lt;/FormItem&gt;
+                )}
+              /&gt;
+              &lt;div className=&quot;hidden sm:block&quot;&gt;&lt;/div&gt;
+              
+              &lt;FormField
+                control={form.control}
+                name=&quot;cost&quot;
+                render={({ field }) =&gt; (
+                  &lt;FormItem&gt;
+                    &lt;FormLabel&gt;ต้นทุนโดยประมาณ (บาท)&lt;/FormLabel&gt;
+                    &lt;FormControl&gt;
+                      &lt;Input type=&quot;number&quot; min=&quot;0&quot; placeholder=&quot;0&quot; {...field} /&gt;
+                    &lt;/FormControl&gt;
+                    &lt;FormMessage /&gt;
+                  &lt;/FormItem&gt;
+                )}
+              /&gt;
+              &lt;FormField
+                control={form.control}
+                name=&quot;price&quot;
+                render={({ field }) =&gt; (
+                  &lt;FormItem&gt;
+                    &lt;div className=&quot;flex items-center justify-between mb-1&quot;&gt;
+                      &lt;FormLabel className=&quot;mb-0&quot;&gt;ราคาลูกค้า (บาท)&lt;/FormLabel&gt;
+                      &lt;FormField
+                        control={form.control}
+                        name=&quot;priceUnknown&quot;
+                        render={({ field: chkField }) =&gt; (
+                          &lt;label className=&quot;flex items-center gap-1.5 cursor-pointer text-sm text-muted-foreground select-none&quot;&gt;
+                            &lt;Checkbox
+                              checked={!!chkField.value}
+                              onCheckedChange={chkField.onChange}
+                            /&gt;
+                            รอแจ้งราคา
+                          &lt;/label&gt;
+                        )}
+                      /&gt;
+                    &lt;/div&gt;
+                    &lt;FormControl&gt;
+                      &lt;Input
+                        type=&quot;number&quot;
+                        min=&quot;0&quot;
+                        placeholder={priceUnknown ? &quot;รอแจ้งราคา&quot; : &quot;0&quot;}
+                        disabled={!!priceUnknown}
+                        className={priceUnknown ? &quot;bg-muted text-muted-foreground italic&quot; : &quot;&quot;}
+                        {...field}
+                        value={priceUnknown ? &quot;&quot; : (field.value ?? &quot;&quot;)}
+                      /&gt;
+                    &lt;/FormControl&gt;
+                    &lt;FormMessage /&gt;
+                  &lt;/FormItem&gt;
+                )}
+              /&gt;
+            &lt;/CardContent&gt;
+          &lt;/Card&gt;
+
+          &lt;div className=&quot;fixed bottom-0 left-0 right-0 p-4 bg-background border-t flex justify-end gap-4 z-10 sm:static sm:bg-transparent sm:border-0 sm:p-0&quot;&gt;
+            &lt;Button type=&quot;button&quot; variant=&quot;outline&quot; onClick={() =&gt; setLocation(&quot;/repairs&quot;)}&gt;ยกเลิก&lt;/Button&gt;
+            &lt;Button type=&quot;submit&quot; disabled={createRepair.isPending}&gt;
+              {createRepair.isPending ? &lt;Loader2 className=&quot;mr-2 h-4 w-4 animate-spin&quot; /&gt; : &lt;Save className=&quot;mr-2 h-4 w-4&quot; /&gt;}
+              บันทึกการรับซ่อม
+            &lt;/Button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/Form&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="📄-หน้าต่างๆ-Pages-pages-repairs-list_tsx">
+  <div class="file-header">📄 pages/repairs-list.tsx</div>
+  <pre><code class="language-typescript">import { useListRepairs, getListRepairsQueryKey } from &quot;@workspace/api-client-react&quot;;
+import { STATUS_MAP } from &quot;@/lib/constants&quot;;
+import { Link } from &quot;wouter&quot;;
+import { useState } from &quot;react&quot;;
+import { Input } from &quot;@/components/ui/input&quot;;
+import { Card, CardContent } from &quot;@/components/ui/card&quot;;
+import { Skeleton } from &quot;@/components/ui/skeleton&quot;;
+import { Search } from &quot;lucide-react&quot;;
+import { Tabs, TabsList, TabsTrigger } from &quot;@/components/ui/tabs&quot;;
+
+export default function RepairsList() {
+  const [search, setSearch] = useState(&quot;&quot;);
+  const [status, setStatus] = useState&lt;string&gt;(&quot;all&quot;);
+
+  const queryParams = {
+    ...(search ? { search } : {}),
+    ...(status !== &quot;all&quot; ? { status } : {})
+  };
+
+  const { data: repairs, isLoading } = useListRepairs(queryParams);
+
+  return (
+    &lt;div className=&quot;p-4 sm:p-6 space-y-6 max-w-7xl mx-auto&quot;&gt;
+      &lt;div className=&quot;flex flex-col sm:flex-row sm:items-center justify-between gap-4&quot;&gt;
+        &lt;h1 className=&quot;text-2xl font-bold tracking-tight&quot;&gt;รายการซ่อม (Job List)&lt;/h1&gt;
+        &lt;Link href=&quot;/repairs/new&quot;&gt;
+          &lt;div className=&quot;inline-flex h-10 items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 cursor-pointer&quot;&gt;
+            + รับเครื่องซ่อมใหม่
+          &lt;/div&gt;
+        &lt;/Link&gt;
+      &lt;/div&gt;
+
+      &lt;div className=&quot;flex flex-col gap-4&quot;&gt;
+        &lt;div className=&quot;relative w-full max-w-md&quot;&gt;
+          &lt;Search className=&quot;absolute left-2.5 top-2.5 h-4 w-4 text-muted-foreground&quot; /&gt;
+          &lt;Input
+            placeholder=&quot;ค้นหาชื่อลูกค้า, เบอร์โทร, เลขที่งาน...&quot;
+            className=&quot;pl-9 bg-card&quot;
+            value={search}
+            onChange={(e) =&gt; setSearch(e.target.value)}
+          /&gt;
+        &lt;/div&gt;
+
+        &lt;Tabs defaultValue=&quot;all&quot; value={status} onValueChange={setStatus} className=&quot;w-full overflow-x-auto&quot;&gt;
+          &lt;TabsList className=&quot;w-auto inline-flex h-10 items-center justify-start rounded-md bg-muted p-1 text-muted-foreground whitespace-nowrap&quot;&gt;
+            &lt;TabsTrigger value=&quot;all&quot;&gt;ทั้งหมด&lt;/TabsTrigger&gt;
+            &lt;TabsTrigger value=&quot;pending&quot;&gt;รอดำเนินการ&lt;/TabsTrigger&gt;
+            &lt;TabsTrigger value=&quot;received&quot;&gt;รับเครื่องแล้ว&lt;/TabsTrigger&gt;
+            &lt;TabsTrigger value=&quot;repairing&quot;&gt;กำลังซ่อม&lt;/TabsTrigger&gt;
+            &lt;TabsTrigger value=&quot;repaired&quot;&gt;ซ่อมเสร็จแล้ว&lt;/TabsTrigger&gt;
+            &lt;TabsTrigger value=&quot;returned&quot;&gt;ส่งคืนแล้ว&lt;/TabsTrigger&gt;
+          &lt;/TabsList&gt;
+        &lt;/Tabs&gt;
+      &lt;/div&gt;
+
+      &lt;Card className=&quot;shadow-sm border-border overflow-hidden&quot;&gt;
+        &lt;div className=&quot;overflow-x-auto&quot;&gt;
+          &lt;table className=&quot;w-full text-sm text-left&quot;&gt;
+            &lt;thead className=&quot;text-xs text-muted-foreground bg-muted/50 uppercase&quot;&gt;
+              &lt;tr&gt;
+                &lt;th className=&quot;px-4 py-3 font-medium&quot;&gt;เลขที่งาน&lt;/th&gt;
+                &lt;th className=&quot;px-4 py-3 font-medium&quot;&gt;ลูกค้า&lt;/th&gt;
+                &lt;th className=&quot;px-4 py-3 font-medium&quot;&gt;รุ่นมือถือ&lt;/th&gt;
+                &lt;th className=&quot;px-4 py-3 font-medium text-right&quot;&gt;ราคา&lt;/th&gt;
+                &lt;th className=&quot;px-4 py-3 font-medium text-center&quot;&gt;สถานะ&lt;/th&gt;
+                &lt;th className=&quot;px-4 py-3 font-medium text-right&quot;&gt;วันที่รับ&lt;/th&gt;
+              &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody className=&quot;divide-y divide-border&quot;&gt;
+              {isLoading ? (
+                Array.from({ length: 5 }).map((_, i) =&gt; (
+                  &lt;tr key={i}&gt;
+                    &lt;td className=&quot;px-4 py-4&quot;&gt;&lt;Skeleton className=&quot;h-4 w-20&quot; /&gt;&lt;/td&gt;
+                    &lt;td className=&quot;px-4 py-4&quot;&gt;&lt;Skeleton className=&quot;h-4 w-32&quot; /&gt;&lt;/td&gt;
+                    &lt;td className=&quot;px-4 py-4&quot;&gt;&lt;Skeleton className=&quot;h-4 w-24&quot; /&gt;&lt;/td&gt;
+                    &lt;td className=&quot;px-4 py-4&quot;&gt;&lt;Skeleton className=&quot;h-4 w-16 ml-auto&quot; /&gt;&lt;/td&gt;
+                    &lt;td className=&quot;px-4 py-4&quot;&gt;&lt;Skeleton className=&quot;h-6 w-24 mx-auto rounded-full&quot; /&gt;&lt;/td&gt;
+                    &lt;td className=&quot;px-4 py-4&quot;&gt;&lt;Skeleton className=&quot;h-4 w-20 ml-auto&quot; /&gt;&lt;/td&gt;
+                  &lt;/tr&gt;
+                ))
+              ) : repairs?.length === 0 ? (
+                &lt;tr&gt;
+                  &lt;td colSpan={6} className=&quot;px-4 py-8 text-center text-muted-foreground&quot;&gt;
+                    ไม่พบรายการที่ค้นหา
+                  &lt;/td&gt;
+                &lt;/tr&gt;
+              ) : (
+                repairs?.map((repair) =&gt; {
+                  const statusConfig = STATUS_MAP[repair.status] || { label: repair.status, color: &quot;bg-gray-100 text-gray-800&quot; };
+                  return (
+                    &lt;tr key={repair.id} className=&quot;hover:bg-muted/50 transition-colors group&quot;&gt;
+                      &lt;td className=&quot;px-4 py-3 font-medium text-foreground whitespace-nowrap&quot;&gt;
+                        &lt;Link href={`/repairs/${repair.id}`} className=&quot;hover:text-primary transition-colors block&quot;&gt;
+                          {repair.jobNumber}
+                        &lt;/Link&gt;
+                      &lt;/td&gt;
+                      &lt;td className=&quot;px-4 py-3&quot;&gt;
+                        &lt;div className=&quot;font-medium&quot;&gt;{repair.customerName}&lt;/div&gt;
+                        {repair.customerPhone &amp;&amp; &lt;div className=&quot;text-xs text-muted-foreground&quot;&gt;{repair.customerPhone}&lt;/div&gt;}
+                      &lt;/td&gt;
+                      &lt;td className=&quot;px-4 py-3&quot;&gt;{repair.phoneModel}&lt;/td&gt;
+                      &lt;td className=&quot;px-4 py-3 text-right font-medium&quot;&gt;
+                        {repair.price ? `฿${repair.price.toLocaleString()}` : &#x27;-&#x27;}
+                      &lt;/td&gt;
+                      &lt;td className=&quot;px-4 py-3 text-center&quot;&gt;
+                        &lt;span className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium border ${statusConfig.color}`}&gt;
+                          {statusConfig.label}
+                        &lt;/span&gt;
+                      &lt;/td&gt;
+                      &lt;td className=&quot;px-4 py-3 text-right text-muted-foreground whitespace-nowrap&quot;&gt;
+                        {new Date(repair.createdAt).toLocaleDateString(&#x27;th-TH&#x27;, { 
+                          year: &#x27;numeric&#x27;, month: &#x27;short&#x27;, day: &#x27;numeric&#x27; 
+                        })}
+                      &lt;/td&gt;
+                    &lt;/tr&gt;
+                  );
+                })
+              )}
+            &lt;/tbody&gt;
+          &lt;/table&gt;
+        &lt;/div&gt;
+      &lt;/Card&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="📄-หน้าต่างๆ-Pages-pages-repair-detail_tsx">
+  <div class="file-header">📄 pages/repair-detail.tsx</div>
+  <pre><code class="language-typescript">import { useGetRepair, useUpdateRepair, useDeleteRepair, getListRepairsQueryKey, getGetRepairStatsQueryKey, getGetRepairQueryKey } from &quot;@workspace/api-client-react&quot;;
+import { useRoute, useLocation } from &quot;wouter&quot;;
+import { Button } from &quot;@/components/ui/button&quot;;
+import { Card, CardContent, CardHeader, CardTitle } from &quot;@/components/ui/card&quot;;
+import { STATUS_MAP, LOCK_TYPES } from &quot;@/lib/constants&quot;;
+import { ArrowLeft, Printer, Trash2, Edit2, Loader2, Save, X, Phone, Smartphone, Hash, User, Calendar, CreditCard, PenTool, Wrench } from &quot;lucide-react&quot;;
+import { Skeleton } from &quot;@/components/ui/skeleton&quot;;
+import { useQueryClient } from &quot;@tanstack/react-query&quot;;
+import { useToast } from &quot;@/hooks/use-toast&quot;;
+import { 
+  AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, 
+  AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger 
+} from &quot;@/components/ui/alert-dialog&quot;;
+import { useState, useEffect } from &quot;react&quot;;
+import { Input } from &quot;@/components/ui/input&quot;;
+import { Textarea } from &quot;@/components/ui/textarea&quot;;
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from &quot;@/components/ui/select&quot;;
+import { PatternLock } from &quot;@/components/pattern-lock&quot;;
+import { PinPad } from &quot;@/components/pin-pad&quot;;
+import { Checkbox } from &quot;@/components/ui/checkbox&quot;;
+
+export default function RepairDetail() {
+  const [, params] = useRoute(&quot;/repairs/:id&quot;);
+  const id = Number(params?.id);
+  const [, setLocation] = useLocation();
+  const queryClient = useQueryClient();
+  const { toast } = useToast();
+  
+  const [isEditing, setIsEditing] = useState(false);
+  const [priceUnknown, setPriceUnknown] = useState(false);
+  
+  const { data: repair, isLoading } = useGetRepair(id, { 
+    query: { enabled: !!id, queryKey: getGetRepairQueryKey(id) } 
+  });
+  
+  const updateRepair = useUpdateRepair();
+  const deleteRepair = useDeleteRepair();
+
+  // Edit form state
+  const [formData, setFormData] = useState&lt;any&gt;({});
+
+  useEffect(() =&gt; {
+    if (repair) {
+      const isPriceNull = repair.price === null || repair.price === undefined;
+      setPriceUnknown(isPriceNull);
+      setFormData({
+        customerName: repair.customerName,
+        customerPhone: repair.customerPhone || &quot;&quot;,
+        phoneModel: repair.phoneModel,
+        imei: repair.imei || &quot;&quot;,
+        lockType: repair.lockType || &quot;none&quot;,
+        lockCode: repair.lockCode || &quot;&quot;,
+        symptoms: repair.symptoms,
+        parts: repair.parts || &quot;&quot;,
+        repairDetail: repair.repairDetail || &quot;&quot;,
+        cost: repair.cost || 0,
+        price: isPriceNull ? 0 : (repair.price || 0),
+        status: repair.status,
+        technicianNote: repair.technicianNote || &quot;&quot;,
+      });
+    }
+  }, [repair, isEditing]);
+
+  const handleUpdate = () =&gt; {
+    updateRepair.mutate({
+      id,
+      data: {
+        ...formData,
+        cost: Number(formData.cost),
+        price: priceUnknown ? undefined : Number(formData.price),
+      }
+    }, {
+      onSuccess: () =&gt; {
+        setIsEditing(false);
+        queryClient.invalidateQueries({ queryKey: getGetRepairQueryKey(id) });
+        queryClient.invalidateQueries({ queryKey: getListRepairsQueryKey() });
+        queryClient.invalidateQueries({ queryKey: getGetRepairStatsQueryKey() });
+        toast({ title: &quot;อัปเดตข้อมูลสำเร็จ&quot; });
+      },
+      onError: () =&gt; {
+        toast({ title: &quot;เกิดข้อผิดพลาด&quot;, variant: &quot;destructive&quot; });
+      }
+    });
+  };
+
+  const handleDelete = () =&gt; {
+    deleteRepair.mutate({ id }, {
+      onSuccess: () =&gt; {
+        queryClient.invalidateQueries({ queryKey: getListRepairsQueryKey() });
+        queryClient.invalidateQueries({ queryKey: getGetRepairStatsQueryKey() });
+        toast({ title: &quot;ลบรายการสำเร็จ&quot; });
+        setLocation(&quot;/repairs&quot;);
+      },
+      onError: () =&gt; {
+        toast({ title: &quot;ลบรายการไม่สำเร็จ&quot;, variant: &quot;destructive&quot; });
+      }
+    });
+  };
+
+  const handlePrint = () =&gt; {
+    window.print();
+  };
+
+  if (isLoading) {
+    return &lt;div className=&quot;p-6 space-y-4&quot;&gt;&lt;Skeleton className=&quot;h-10 w-1/3&quot; /&gt;&lt;Skeleton className=&quot;h-64 w-full&quot; /&gt;&lt;/div&gt;;
+  }
+
+  if (!repair) {
+    return &lt;div className=&quot;p-6 text-center text-muted-foreground&quot;&gt;ไม่พบข้อมูลงานซ่อม&lt;/div&gt;;
+  }
+
+  const statusConfig = STATUS_MAP[repair.status] || { label: repair.status, color: &quot;bg-gray-100 text-gray-800&quot; };
+
+  return (
+    &lt;div className=&quot;p-4 sm:p-6 max-w-5xl mx-auto pb-24&quot;&gt;
+      {/* Header - Hidden in Print */}
+      &lt;div className=&quot;no-print flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6&quot;&gt;
+        &lt;div className=&quot;flex items-center gap-4&quot;&gt;
+          &lt;Button variant=&quot;ghost&quot; size=&quot;icon&quot; onClick={() =&gt; setLocation(&quot;/repairs&quot;)}&gt;
+            &lt;ArrowLeft className=&quot;h-5 w-5&quot; /&gt;
+          &lt;/Button&gt;
+          &lt;div&gt;
+            &lt;h1 className=&quot;text-2xl font-bold tracking-tight&quot;&gt;รายละเอียดงานซ่อม&lt;/h1&gt;
+            &lt;p className=&quot;text-muted-foreground text-sm&quot;&gt;{repair.jobNumber}&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;div className=&quot;flex gap-2&quot;&gt;
+          {!isEditing ? (
+            &lt;&gt;
+              &lt;Button variant=&quot;outline&quot; onClick={handlePrint}&gt;
+                &lt;Printer className=&quot;mr-2 h-4 w-4&quot; /&gt; พิมพ์ใบซ่อม
+              &lt;/Button&gt;
+              &lt;Button onClick={() =&gt; setIsEditing(true)}&gt;
+                &lt;Edit2 className=&quot;mr-2 h-4 w-4&quot; /&gt; แก้ไขข้อมูล
+              &lt;/Button&gt;
+              &lt;AlertDialog&gt;
+                &lt;AlertDialogTrigger asChild&gt;
+                  &lt;Button variant=&quot;destructive&quot; size=&quot;icon&quot;&gt;&lt;Trash2 className=&quot;h-4 w-4&quot; /&gt;&lt;/Button&gt;
+                &lt;/AlertDialogTrigger&gt;
+                &lt;AlertDialogContent&gt;
+                  &lt;AlertDialogHeader&gt;
+                    &lt;AlertDialogTitle&gt;ยืนยันการลบ?&lt;/AlertDialogTitle&gt;
+                    &lt;AlertDialogDescription&gt;
+                      คุณกำลังจะลบรายการซ่อม {repair.jobNumber} การกระทำนี้ไม่สามารถย้อนกลับได้
+                    &lt;/AlertDialogDescription&gt;
+                  &lt;/AlertDialogHeader&gt;
+                  &lt;AlertDialogFooter&gt;
+                    &lt;AlertDialogCancel&gt;ยกเลิก&lt;/AlertDialogCancel&gt;
+                    &lt;AlertDialogAction onClick={handleDelete} className=&quot;bg-destructive hover:bg-destructive/90&quot;&gt;ลบรายการ&lt;/AlertDialogAction&gt;
+                  &lt;/AlertDialogFooter&gt;
+                &lt;/AlertDialogContent&gt;
+              &lt;/AlertDialog&gt;
+            &lt;/&gt;
+          ) : (
+            &lt;&gt;
+              &lt;Button variant=&quot;outline&quot; onClick={() =&gt; setIsEditing(false)}&gt;
+                &lt;X className=&quot;mr-2 h-4 w-4&quot; /&gt; ยกเลิก
+              &lt;/Button&gt;
+              &lt;Button onClick={handleUpdate} disabled={updateRepair.isPending}&gt;
+                {updateRepair.isPending ? &lt;Loader2 className=&quot;mr-2 h-4 w-4 animate-spin&quot; /&gt; : &lt;Save className=&quot;mr-2 h-4 w-4&quot; /&gt;}
+                บันทึกการแก้ไข
+              &lt;/Button&gt;
+            &lt;/&gt;
+          )}
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      {/* ===== PRINT SLIP - only visible when printing ===== */}
+      &lt;div className=&quot;hidden print-only&quot;&gt;
+        {/* Shop Header */}
+        &lt;div className=&quot;slip-header text-center pb-3 mb-4&quot; style={{borderBottom: &quot;2px solid #000&quot;}}&gt;
+          &lt;div style={{fontSize:&quot;18pt&quot;, fontWeight:&quot;bold&quot;, letterSpacing:&quot;0.5px&quot;}}&gt;ศูนย์ซ่อมมือถือรัตภูมิ&lt;/div&gt;
+          &lt;div style={{fontSize:&quot;12pt&quot;, fontWeight:&quot;600&quot;, marginTop:&quot;2px&quot;}}&gt;By ฟู่เฮงโมบาย&lt;/div&gt;
+          &lt;div style={{fontSize:&quot;9pt&quot;, marginTop:&quot;4px&quot;, color:&quot;#444&quot;}}&gt;ใบรับซ่อม / Receipt&lt;/div&gt;
+        &lt;/div&gt;
+
+        {/* Job Number + Date row */}
+        &lt;div style={{display:&quot;flex&quot;, justifyContent:&quot;space-between&quot;, marginBottom:&quot;10px&quot;, fontSize:&quot;9pt&quot;}}&gt;
+          &lt;div&gt;&lt;strong&gt;เลขที่งาน:&lt;/strong&gt; {repair.jobNumber}&lt;/div&gt;
+          &lt;div&gt;&lt;strong&gt;วันที่:&lt;/strong&gt; {new Date(repair.createdAt).toLocaleDateString(&#x27;th-TH&#x27;, {day:&#x27;2-digit&#x27;, month:&#x27;2-digit&#x27;, year:&#x27;numeric&#x27;})}&lt;/div&gt;
+          &lt;div&gt;&lt;strong&gt;สถานะ:&lt;/strong&gt; {STATUS_MAP[repair.status]?.label || repair.status}&lt;/div&gt;
+        &lt;/div&gt;
+
+        {/* Two column info */}
+        &lt;div style={{display:&quot;grid&quot;, gridTemplateColumns:&quot;1fr 1fr&quot;, gap:&quot;12px&quot;, marginBottom:&quot;10px&quot;, fontSize:&quot;9.5pt&quot;}}&gt;
+          &lt;div style={{border:&quot;1px solid #ccc&quot;, borderRadius:&quot;4px&quot;, padding:&quot;8px&quot;}}&gt;
+            &lt;div style={{fontWeight:&quot;bold&quot;, borderBottom:&quot;1px solid #eee&quot;, paddingBottom:&quot;4px&quot;, marginBottom:&quot;6px&quot;, fontSize:&quot;9pt&quot;}}&gt;ข้อมูลลูกค้า&lt;/div&gt;
+            &lt;div&gt;&lt;strong&gt;ชื่อ:&lt;/strong&gt; {repair.customerName}&lt;/div&gt;
+            &lt;div&gt;&lt;strong&gt;โทร:&lt;/strong&gt; {repair.customerPhone || &quot;-&quot;}&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div style={{border:&quot;1px solid #ccc&quot;, borderRadius:&quot;4px&quot;, padding:&quot;8px&quot;}}&gt;
+            &lt;div style={{fontWeight:&quot;bold&quot;, borderBottom:&quot;1px solid #eee&quot;, paddingBottom:&quot;4px&quot;, marginBottom:&quot;6px&quot;, fontSize:&quot;9pt&quot;}}&gt;ข้อมูลอุปกรณ์&lt;/div&gt;
+            &lt;div&gt;&lt;strong&gt;รุ่น:&lt;/strong&gt; {repair.phoneModel}&lt;/div&gt;
+            &lt;div&gt;&lt;strong&gt;IMEI:&lt;/strong&gt; {repair.imei || &quot;-&quot;}&lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        {/* Symptoms &amp; Parts */}
+        &lt;div style={{border:&quot;1px solid #ccc&quot;, borderRadius:&quot;4px&quot;, padding:&quot;8px&quot;, marginBottom:&quot;10px&quot;, fontSize:&quot;9.5pt&quot;}}&gt;
+          &lt;div style={{fontWeight:&quot;bold&quot;, borderBottom:&quot;1px solid #eee&quot;, paddingBottom:&quot;4px&quot;, marginBottom:&quot;6px&quot;, fontSize:&quot;9pt&quot;}}&gt;อาการเสียที่แจ้ง&lt;/div&gt;
+          &lt;div style={{whiteSpace:&quot;pre-wrap&quot;, minHeight:&quot;28px&quot;}}&gt;{repair.symptoms}&lt;/div&gt;
+        &lt;/div&gt;
+
+        {(repair.parts || repair.repairDetail) &amp;&amp; (
+          &lt;div style={{display:&quot;grid&quot;, gridTemplateColumns:&quot;1fr 1fr&quot;, gap:&quot;12px&quot;, marginBottom:&quot;10px&quot;, fontSize:&quot;9.5pt&quot;}}&gt;
+            {repair.parts &amp;&amp; (
+              &lt;div style={{border:&quot;1px solid #ccc&quot;, borderRadius:&quot;4px&quot;, padding:&quot;8px&quot;}}&gt;
+                &lt;div style={{fontWeight:&quot;bold&quot;, borderBottom:&quot;1px solid #eee&quot;, paddingBottom:&quot;4px&quot;, marginBottom:&quot;6px&quot;, fontSize:&quot;9pt&quot;}}&gt;อะไหล่ที่ใช้&lt;/div&gt;
+                &lt;div style={{whiteSpace:&quot;pre-wrap&quot;}}&gt;{repair.parts}&lt;/div&gt;
+              &lt;/div&gt;
+            )}
+            {repair.repairDetail &amp;&amp; (
+              &lt;div style={{border:&quot;1px solid #ccc&quot;, borderRadius:&quot;4px&quot;, padding:&quot;8px&quot;}}&gt;
+                &lt;div style={{fontWeight:&quot;bold&quot;, borderBottom:&quot;1px solid #eee&quot;, paddingBottom:&quot;4px&quot;, marginBottom:&quot;6px&quot;, fontSize:&quot;9pt&quot;}}&gt;รายละเอียดการซ่อม&lt;/div&gt;
+                &lt;div style={{whiteSpace:&quot;pre-wrap&quot;}}&gt;{repair.repairDetail}&lt;/div&gt;
+              &lt;/div&gt;
+            )}
+          &lt;/div&gt;
+        )}
+
+        {/* Price Summary */}
+        &lt;div style={{border:&quot;2px solid #000&quot;, borderRadius:&quot;4px&quot;, padding:&quot;10px&quot;, marginBottom:&quot;16px&quot;, fontSize:&quot;10pt&quot;}}&gt;
+          &lt;div style={{display:&quot;flex&quot;, justifyContent:&quot;space-between&quot;, marginBottom:&quot;4px&quot;}}&gt;
+            &lt;span&gt;ราคาซ่อม&lt;/span&gt;
+            {repair.price === null || repair.price === undefined
+              ? &lt;span style={{color:&quot;#b45309&quot;, fontWeight:&quot;bold&quot;}}&gt;รอแจ้งราคา&lt;/span&gt;
+              : &lt;strong&gt;฿{repair.price?.toLocaleString()}&lt;/strong&gt;
+            }
+          &lt;/div&gt;
+          &lt;div style={{borderTop:&quot;1px dashed #999&quot;, paddingTop:&quot;6px&quot;, marginTop:&quot;4px&quot;, fontSize:&quot;9pt&quot;, color:&quot;#555&quot;}}&gt;
+            &lt;em&gt;ราคานี้รวม VAT แล้ว / ไม่รวมอะไหล่เพิ่มเติมที่ยังไม่ได้ระบุ&lt;/em&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        {/* Signatures */}
+        &lt;div style={{display:&quot;flex&quot;, justifyContent:&quot;space-around&quot;, marginTop:&quot;20px&quot;, fontSize:&quot;9pt&quot;}}&gt;
+          &lt;div style={{textAlign:&quot;center&quot;, width:&quot;160px&quot;}}&gt;
+            &lt;div style={{borderBottom:&quot;1px solid #000&quot;, marginBottom:&quot;4px&quot;, height:&quot;28px&quot;}}&gt;&lt;/div&gt;
+            &lt;div&gt;ผู้ส่งซ่อม (ลูกค้า)&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div style={{textAlign:&quot;center&quot;, width:&quot;160px&quot;}}&gt;
+            &lt;div style={{borderBottom:&quot;1px solid #000&quot;, marginBottom:&quot;4px&quot;, height:&quot;28px&quot;}}&gt;&lt;/div&gt;
+            &lt;div&gt;ผู้รับซ่อม (ช่าง)&lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div style={{textAlign:&quot;center&quot;, marginTop:&quot;14px&quot;, fontSize:&quot;8.5pt&quot;, color:&quot;#666&quot;, borderTop:&quot;1px solid #ccc&quot;, paddingTop:&quot;8px&quot;}}&gt;
+          ขอบคุณที่ใช้บริการ ศูนย์ซ่อมมือถือรัตภูมิ By ฟู่เฮงโมบาย
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div className=&quot;grid gap-6 md:grid-cols-3&quot;&gt;
+        {/* Main Content */}
+        &lt;div className=&quot;md:col-span-2 space-y-6&quot;&gt;
+          &lt;Card&gt;
+            &lt;CardHeader className=&quot;flex flex-row items-center justify-between py-4&quot;&gt;
+              &lt;CardTitle className=&quot;text-lg flex items-center gap-2&quot;&gt;&lt;User className=&quot;h-5 w-5 text-muted-foreground&quot; /&gt; ข้อมูลลูกค้าและอุปกรณ์&lt;/CardTitle&gt;
+              {!isEditing &amp;&amp; (
+                &lt;span className={`no-print px-3 py-1 rounded-full text-xs font-medium border ${statusConfig.color}`}&gt;
+                  {statusConfig.label}
+                &lt;/span&gt;
+              )}
+            &lt;/CardHeader&gt;
+            &lt;CardContent className=&quot;grid gap-4 sm:grid-cols-2&quot;&gt;
+              {isEditing ? (
+                &lt;&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium&quot;&gt;ชื่อลูกค้า&lt;/label&gt;
+                    &lt;Input value={formData.customerName} onChange={e =&gt; setFormData({...formData, customerName: e.target.value})} /&gt;
+                  &lt;/div&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium&quot;&gt;เบอร์โทร&lt;/label&gt;
+                    &lt;Input value={formData.customerPhone} onChange={e =&gt; setFormData({...formData, customerPhone: e.target.value})} /&gt;
+                  &lt;/div&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium&quot;&gt;รุ่นมือถือ&lt;/label&gt;
+                    &lt;Input value={formData.phoneModel} onChange={e =&gt; setFormData({...formData, phoneModel: e.target.value})} /&gt;
+                  &lt;/div&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium&quot;&gt;IMEI&lt;/label&gt;
+                    &lt;Input value={formData.imei} onChange={e =&gt; setFormData({...formData, imei: e.target.value})} /&gt;
+                  &lt;/div&gt;
+                &lt;/&gt;
+              ) : (
+                &lt;&gt;
+                  &lt;div&gt;
+                    &lt;p className=&quot;text-sm text-muted-foreground&quot;&gt;ชื่อลูกค้า&lt;/p&gt;
+                    &lt;p className=&quot;font-medium text-lg&quot;&gt;{repair.customerName}&lt;/p&gt;
+                  &lt;/div&gt;
+                  &lt;div&gt;
+                    &lt;p className=&quot;text-sm text-muted-foreground&quot;&gt;เบอร์โทร&lt;/p&gt;
+                    &lt;p className=&quot;font-medium&quot;&gt;{repair.customerPhone || &quot;-&quot;}&lt;/p&gt;
+                  &lt;/div&gt;
+                  &lt;div&gt;
+                    &lt;p className=&quot;text-sm text-muted-foreground&quot;&gt;รุ่นมือถือ&lt;/p&gt;
+                    &lt;p className=&quot;font-medium&quot;&gt;{repair.phoneModel}&lt;/p&gt;
+                  &lt;/div&gt;
+                  &lt;div&gt;
+                    &lt;p className=&quot;text-sm text-muted-foreground&quot;&gt;IMEI&lt;/p&gt;
+                    &lt;p className=&quot;font-medium&quot;&gt;{repair.imei || &quot;-&quot;}&lt;/p&gt;
+                  &lt;/div&gt;
+                &lt;/&gt;
+              )}
+            &lt;/CardContent&gt;
+          &lt;/Card&gt;
+
+          &lt;Card&gt;
+            &lt;CardHeader className=&quot;py-4&quot;&gt;
+              &lt;CardTitle className=&quot;text-lg flex items-center gap-2&quot;&gt;&lt;PenTool className=&quot;h-5 w-5 text-muted-foreground&quot; /&gt; ข้อมูลการซ่อม&lt;/CardTitle&gt;
+            &lt;/CardHeader&gt;
+            &lt;CardContent className=&quot;space-y-4&quot;&gt;
+              {isEditing ? (
+                &lt;&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium&quot;&gt;อาการเสีย&lt;/label&gt;
+                    &lt;Textarea value={formData.symptoms} onChange={e =&gt; setFormData({...formData, symptoms: e.target.value})} /&gt;
+                  &lt;/div&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium&quot;&gt;อะไหล่ที่ใช้&lt;/label&gt;
+                    &lt;Textarea value={formData.parts} onChange={e =&gt; setFormData({...formData, parts: e.target.value})} /&gt;
+                  &lt;/div&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium&quot;&gt;รายละเอียดการซ่อม&lt;/label&gt;
+                    &lt;Textarea value={formData.repairDetail} onChange={e =&gt; setFormData({...formData, repairDetail: e.target.value})} /&gt;
+                  &lt;/div&gt;
+                &lt;/&gt;
+              ) : (
+                &lt;&gt;
+                  &lt;div&gt;
+                    &lt;p className=&quot;text-sm text-muted-foreground font-medium mb-1&quot;&gt;อาการเสียที่แจ้ง&lt;/p&gt;
+                    &lt;div className=&quot;p-3 bg-muted/30 rounded-md whitespace-pre-wrap&quot;&gt;{repair.symptoms}&lt;/div&gt;
+                  &lt;/div&gt;
+                  {(repair.parts || repair.repairDetail) &amp;&amp; (
+                    &lt;div className=&quot;grid gap-4 sm:grid-cols-2 pt-2 border-t&quot;&gt;
+                      {repair.parts &amp;&amp; (
+                        &lt;div&gt;
+                          &lt;p className=&quot;text-sm text-muted-foreground font-medium mb-1&quot;&gt;อะไหล่ที่ใช้&lt;/p&gt;
+                          &lt;p className=&quot;whitespace-pre-wrap&quot;&gt;{repair.parts}&lt;/p&gt;
+                        &lt;/div&gt;
+                      )}
+                      {repair.repairDetail &amp;&amp; (
+                        &lt;div&gt;
+                          &lt;p className=&quot;text-sm text-muted-foreground font-medium mb-1&quot;&gt;รายละเอียดการซ่อม&lt;/p&gt;
+                          &lt;p className=&quot;whitespace-pre-wrap&quot;&gt;{repair.repairDetail}&lt;/p&gt;
+                        &lt;/div&gt;
+                      )}
+                    &lt;/div&gt;
+                  )}
+                &lt;/&gt;
+              )}
+            &lt;/CardContent&gt;
+          &lt;/Card&gt;
+        &lt;/div&gt;
+
+        {/* Sidebar */}
+        &lt;div className=&quot;space-y-6&quot;&gt;
+          &lt;Card className=&quot;no-print&quot;&gt;
+            &lt;CardHeader className=&quot;py-4 bg-muted/30&quot;&gt;
+              &lt;CardTitle className=&quot;text-base flex items-center gap-2&quot;&gt;สถานะงาน&lt;/CardTitle&gt;
+            &lt;/CardHeader&gt;
+            &lt;CardContent className=&quot;pt-4 space-y-4&quot;&gt;
+              {isEditing ? (
+                &lt;div className=&quot;space-y-1&quot;&gt;
+                  &lt;label className=&quot;text-sm font-medium&quot;&gt;สถานะ&lt;/label&gt;
+                  &lt;Select value={formData.status} onValueChange={val =&gt; setFormData({...formData, status: val})}&gt;
+                    &lt;SelectTrigger&gt;
+                      &lt;SelectValue /&gt;
+                    &lt;/SelectTrigger&gt;
+                    &lt;SelectContent&gt;
+                      {Object.entries(STATUS_MAP).map(([key, config]) =&gt; (
+                        &lt;SelectItem key={key} value={key}&gt;{config.label}&lt;/SelectItem&gt;
+                      ))}
+                    &lt;/SelectContent&gt;
+                  &lt;/Select&gt;
+                &lt;/div&gt;
+              ) : (
+                &lt;div className=&quot;space-y-3&quot;&gt;
+                  &lt;div className=&quot;flex justify-between items-center text-sm&quot;&gt;
+                    &lt;span className=&quot;text-muted-foreground&quot;&gt;รับเครื่องเมื่อ&lt;/span&gt;
+                    &lt;span&gt;{new Date(repair.createdAt).toLocaleDateString(&#x27;th-TH&#x27;)}&lt;/span&gt;
+                  &lt;/div&gt;
+                  {repair.updatedAt &amp;&amp; (
+                    &lt;div className=&quot;flex justify-between items-center text-sm&quot;&gt;
+                      &lt;span className=&quot;text-muted-foreground&quot;&gt;อัปเดตล่าสุด&lt;/span&gt;
+                      &lt;span&gt;{new Date(repair.updatedAt).toLocaleDateString(&#x27;th-TH&#x27;)}&lt;/span&gt;
+                    &lt;/div&gt;
+                  )}
+                &lt;/div&gt;
+              )}
+            &lt;/CardContent&gt;
+          &lt;/Card&gt;
+
+          &lt;Card&gt;
+            &lt;CardHeader className=&quot;py-4 bg-primary/10&quot;&gt;
+              &lt;CardTitle className=&quot;text-base flex items-center gap-2&quot;&gt;&lt;CreditCard className=&quot;h-4 w-4&quot; /&gt; ค่าใช้จ่าย&lt;/CardTitle&gt;
+            &lt;/CardHeader&gt;
+            &lt;CardContent className=&quot;pt-4 space-y-4&quot;&gt;
+              {isEditing ? (
+                &lt;div className=&quot;space-y-4&quot;&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium text-muted-foreground&quot;&gt;ทุน (บาท)&lt;/label&gt;
+                    &lt;Input type=&quot;number&quot; value={formData.cost} onChange={e =&gt; setFormData({...formData, cost: e.target.value})} /&gt;
+                  &lt;/div&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;div className=&quot;flex items-center justify-between mb-1&quot;&gt;
+                      &lt;label className=&quot;text-sm font-medium&quot;&gt;ราคาลูกค้า (บาท)&lt;/label&gt;
+                      &lt;label className=&quot;flex items-center gap-1.5 cursor-pointer text-sm text-muted-foreground select-none&quot;&gt;
+                        &lt;Checkbox checked={priceUnknown} onCheckedChange={(v) =&gt; setPriceUnknown(!!v)} /&gt;
+                        รอแจ้งราคา
+                      &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;Input
+                      type=&quot;number&quot;
+                      value={priceUnknown ? &quot;&quot; : formData.price}
+                      onChange={e =&gt; setFormData({...formData, price: e.target.value})}
+                      disabled={priceUnknown}
+                      placeholder={priceUnknown ? &quot;รอแจ้งราคา&quot; : &quot;0&quot;}
+                      className={priceUnknown ? &quot;bg-muted text-muted-foreground italic&quot; : &quot;&quot;}
+                    /&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              ) : (
+                &lt;&gt;
+                  &lt;div className=&quot;flex justify-between items-center no-print&quot;&gt;
+                    &lt;span className=&quot;text-muted-foreground&quot;&gt;ทุน&lt;/span&gt;
+                    &lt;span&gt;฿{repair.cost?.toLocaleString() || 0}&lt;/span&gt;
+                  &lt;/div&gt;
+                  &lt;div className=&quot;flex justify-between items-center font-bold text-lg&quot;&gt;
+                    &lt;span&gt;ราคาสุทธิ&lt;/span&gt;
+                    {repair.price === null || repair.price === undefined ? (
+                      &lt;span className=&quot;text-amber-600 text-base font-semibold bg-amber-50 border border-amber-200 rounded px-2 py-0.5&quot;&gt;รอแจ้งราคา&lt;/span&gt;
+                    ) : (
+                      &lt;span className=&quot;text-primary&quot;&gt;฿{repair.price?.toLocaleString()}&lt;/span&gt;
+                    )}
+                  &lt;/div&gt;
+                  {repair.price !== null &amp;&amp; repair.price !== undefined &amp;&amp; (
+                    &lt;div className=&quot;flex justify-between items-center border-t pt-2 mt-2 no-print text-sm&quot;&gt;
+                      &lt;span className=&quot;text-muted-foreground&quot;&gt;กำไรคาดการณ์&lt;/span&gt;
+                      &lt;span className=&quot;text-green-600 font-medium&quot;&gt;฿{repair.profit?.toLocaleString() || 0}&lt;/span&gt;
+                    &lt;/div&gt;
+                  )}
+                &lt;/&gt;
+              )}
+            &lt;/CardContent&gt;
+          &lt;/Card&gt;
+
+          &lt;Card className=&quot;no-print&quot;&gt;
+            &lt;CardHeader className=&quot;py-4&quot;&gt;
+              &lt;CardTitle className=&quot;text-base&quot;&gt;ข้อมูลเพิ่มเติม (สำหรับช่าง)&lt;/CardTitle&gt;
+            &lt;/CardHeader&gt;
+            &lt;CardContent className=&quot;space-y-4&quot;&gt;
+              {isEditing ? (
+                &lt;&gt;
+                  &lt;div className=&quot;space-y-1&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium&quot;&gt;ประเภทรหัสผ่าน&lt;/label&gt;
+                    &lt;Select value={formData.lockType} onValueChange={val =&gt; setFormData({...formData, lockType: val, lockCode: &quot;&quot;})}&gt;
+                      &lt;SelectTrigger&gt;
+                        &lt;SelectValue /&gt;
+                      &lt;/SelectTrigger&gt;
+                      &lt;SelectContent&gt;
+                        {LOCK_TYPES.map(type =&gt; (
+                          &lt;SelectItem key={type.value} value={type.value}&gt;{type.label}&lt;/SelectItem&gt;
+                        ))}
+                      &lt;/SelectContent&gt;
+                    &lt;/Select&gt;
+                  &lt;/div&gt;
+                  
+                  {formData.lockType !== &quot;none&quot; &amp;&amp; (
+                    &lt;div className=&quot;space-y-1&quot;&gt;
+                      &lt;label className=&quot;text-sm font-medium&quot;&gt;รหัสผ่าน&lt;/label&gt;
+                      &lt;div className=&quot;scale-75 origin-top-left&quot;&gt;
+                        {formData.lockType === &quot;pattern&quot; ? (
+                          &lt;PatternLock value={formData.lockCode || &quot;&quot;} onChange={val =&gt; setFormData({...formData, lockCode: val})} /&gt;
+                        ) : (
+                          &lt;PinPad value={formData.lockCode || &quot;&quot;} onChange={val =&gt; setFormData({...formData, lockCode: val})} /&gt;
+                        )}
+                      &lt;/div&gt;
+                    &lt;/div&gt;
+                  )}
+
+                  &lt;div className=&quot;space-y-1 mt-4&quot;&gt;
+                    &lt;label className=&quot;text-sm font-medium&quot;&gt;หมายเหตุภายใน&lt;/label&gt;
+                    &lt;Textarea value={formData.technicianNote} onChange={e =&gt; setFormData({...formData, technicianNote: e.target.value})} placeholder=&quot;บันทึกช่วยจำสำหรับช่าง ไม่แสดงในใบเสร็จ&quot; /&gt;
+                  &lt;/div&gt;
+                &lt;/&gt;
+              ) : (
+                &lt;&gt;
+                  &lt;div className=&quot;p-3 bg-amber-50 dark:bg-amber-950/30 rounded-md border border-amber-200 dark:border-amber-900/50&quot;&gt;
+                    &lt;div className=&quot;text-xs font-medium text-amber-800 dark:text-amber-500 mb-1&quot;&gt;รหัสหน้าจอ&lt;/div&gt;
+                    {repair.lockType === &quot;none&quot; || !repair.lockType ? (
+                      &lt;span className=&quot;text-sm text-muted-foreground&quot;&gt;ไม่มีรหัสผ่าน&lt;/span&gt;
+                    ) : (
+                      &lt;div className=&quot;font-mono bg-background px-2 py-1 rounded inline-block text-sm border&quot;&gt;
+                        {repair.lockType === &#x27;pattern&#x27; ? `Pattern: ${repair.lockCode}` : `PIN: ${repair.lockCode}`}
+                      &lt;/div&gt;
+                    )}
+                  &lt;/div&gt;
+                  {repair.technicianNote &amp;&amp; (
+                    &lt;div&gt;
+                      &lt;div className=&quot;text-xs font-medium text-muted-foreground mb-1&quot;&gt;บันทึกภายใน&lt;/div&gt;
+                      &lt;p className=&quot;text-sm p-2 bg-muted rounded-md whitespace-pre-wrap&quot;&gt;{repair.technicianNote}&lt;/p&gt;
+                    &lt;/div&gt;
+                  )}
+                &lt;/&gt;
+              )}
+            &lt;/CardContent&gt;
+          &lt;/Card&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="📄-หน้าต่างๆ-Pages-pages-income-summary_tsx">
+  <div class="file-header">📄 pages/income-summary.tsx</div>
+  <pre><code class="language-typescript">import { useGetDailySummary, useGetMonthlySummary, useGetYearlySummary } from &quot;@workspace/api-client-react&quot;;
+import { Card, CardContent, CardHeader, CardTitle } from &quot;@/components/ui/card&quot;;
+import { Tabs, TabsContent, TabsList, TabsTrigger } from &quot;@/components/ui/tabs&quot;;
+import { format } from &quot;date-fns&quot;;
+import { th } from &quot;date-fns/locale&quot;;
+import { Skeleton } from &quot;@/components/ui/skeleton&quot;;
+import { TrendingUp, TrendingDown, Coins } from &quot;lucide-react&quot;;
+import { useState } from &quot;react&quot;;
+import { Input } from &quot;@/components/ui/input&quot;;
+
+export default function IncomeSummary() {
+  const today = new Date();
+  
+  // Date states
+  const [dailyDate, setDailyDate] = useState(format(today, &quot;yyyy-MM-dd&quot;));
+  const [monthlyMonth, setMonthlyMonth] = useState(today.getMonth() + 1);
+  const [monthlyYear, setMonthlyYear] = useState(today.getFullYear());
+  const [yearlyYear, setYearlyYear] = useState(today.getFullYear());
+
+  // Queries
+  const { data: dailyData, isLoading: dailyLoading } = useGetDailySummary({ date: dailyDate });
+  const { data: monthlyData, isLoading: monthlyLoading } = useGetMonthlySummary({ year: monthlyYear, month: monthlyMonth });
+  const { data: yearlyData, isLoading: yearlyLoading } = useGetYearlySummary({ year: yearlyYear });
+
+  const SummaryCards = ({ data, loading }: { data: any, loading: boolean }) =&gt; (
+    &lt;div className=&quot;grid gap-4 sm:gap-6 grid-cols-1 sm:grid-cols-3 mb-6&quot;&gt;
+      &lt;Card className=&quot;shadow-sm border-l-4 border-l-green-500&quot;&gt;
+        &lt;CardHeader className=&quot;flex flex-row items-center justify-between space-y-0 pb-2&quot;&gt;
+          &lt;CardTitle className=&quot;text-sm font-medium text-muted-foreground&quot;&gt;รายรับรวม (Revenue)&lt;/CardTitle&gt;
+          &lt;TrendingUp className=&quot;h-4 w-4 text-green-500&quot; /&gt;
+        &lt;/CardHeader&gt;
+        &lt;CardContent&gt;
+          {loading ? &lt;Skeleton className=&quot;h-8 w-24&quot; /&gt; : (
+            &lt;div className=&quot;text-2xl font-bold text-foreground&quot;&gt;฿{data?.totalRevenue?.toLocaleString() || 0}&lt;/div&gt;
+          )}
+        &lt;/CardContent&gt;
+      &lt;/Card&gt;
+      
+      &lt;Card className=&quot;shadow-sm border-l-4 border-l-red-500&quot;&gt;
+        &lt;CardHeader className=&quot;flex flex-row items-center justify-between space-y-0 pb-2&quot;&gt;
+          &lt;CardTitle className=&quot;text-sm font-medium text-muted-foreground&quot;&gt;ต้นทุนรวม (Cost)&lt;/CardTitle&gt;
+          &lt;TrendingDown className=&quot;h-4 w-4 text-red-500&quot; /&gt;
+        &lt;/CardHeader&gt;
+        &lt;CardContent&gt;
+          {loading ? &lt;Skeleton className=&quot;h-8 w-24&quot; /&gt; : (
+            &lt;div className=&quot;text-2xl font-bold text-foreground&quot;&gt;฿{data?.totalCost?.toLocaleString() || 0}&lt;/div&gt;
+          )}
+        &lt;/CardContent&gt;
+      &lt;/Card&gt;
+      
+      &lt;Card className=&quot;shadow-sm border-l-4 border-l-amber-500&quot;&gt;
+        &lt;CardHeader className=&quot;flex flex-row items-center justify-between space-y-0 pb-2&quot;&gt;
+          &lt;CardTitle className=&quot;text-sm font-medium text-muted-foreground&quot;&gt;กำไรสุทธิ (Profit)&lt;/CardTitle&gt;
+          &lt;Coins className=&quot;h-4 w-4 text-amber-500&quot; /&gt;
+        &lt;/CardHeader&gt;
+        &lt;CardContent&gt;
+          {loading ? &lt;Skeleton className=&quot;h-8 w-24&quot; /&gt; : (
+            &lt;div className=&quot;text-2xl font-bold text-foreground&quot;&gt;฿{data?.totalProfit?.toLocaleString() || 0}&lt;/div&gt;
+          )}
+        &lt;/CardContent&gt;
+      &lt;/Card&gt;
+    &lt;/div&gt;
+  );
+
+  return (
+    &lt;div className=&quot;p-4 sm:p-6 space-y-6 max-w-7xl mx-auto&quot;&gt;
+      &lt;div className=&quot;flex flex-col gap-2&quot;&gt;
+        &lt;h1 className=&quot;text-2xl font-bold tracking-tight&quot;&gt;สรุปรายได้ (Income Summary)&lt;/h1&gt;
+        &lt;p className=&quot;text-muted-foreground text-sm&quot;&gt;ดูสรุปยอดรายรับ ต้นทุน และกำไรจากการซ่อม&lt;/p&gt;
+      &lt;/div&gt;
+
+      &lt;Tabs defaultValue=&quot;daily&quot; className=&quot;w-full&quot;&gt;
+        &lt;TabsList className=&quot;grid w-full grid-cols-3 max-w-md&quot;&gt;
+          &lt;TabsTrigger value=&quot;daily&quot;&gt;รายวัน&lt;/TabsTrigger&gt;
+          &lt;TabsTrigger value=&quot;monthly&quot;&gt;รายเดือน&lt;/TabsTrigger&gt;
+          &lt;TabsTrigger value=&quot;yearly&quot;&gt;รายปี&lt;/TabsTrigger&gt;
+        &lt;/TabsList&gt;
+        
+        {/* DAILY */}
+        &lt;TabsContent value=&quot;daily&quot; className=&quot;mt-6 space-y-6&quot;&gt;
+          &lt;div className=&quot;flex items-center gap-4 max-w-xs&quot;&gt;
+            &lt;div className=&quot;flex-1&quot;&gt;
+              &lt;label className=&quot;text-sm font-medium mb-1 block&quot;&gt;เลือกวันที่&lt;/label&gt;
+              &lt;Input 
+                type=&quot;date&quot; 
+                value={dailyDate} 
+                onChange={(e) =&gt; setDailyDate(e.target.value)} 
+                className=&quot;bg-card&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;SummaryCards data={dailyData} loading={dailyLoading} /&gt;
+          
+          &lt;Card&gt;
+            &lt;CardHeader&gt;
+              &lt;CardTitle className=&quot;text-base&quot;&gt;รายการซ่อมวันที่ {dailyDate &amp;&amp; format(new Date(dailyDate), &quot;dd MMMM yyyy&quot;, { locale: th })}&lt;/CardTitle&gt;
+            &lt;/CardHeader&gt;
+            &lt;CardContent&gt;
+              {dailyLoading ? (
+                &lt;Skeleton className=&quot;w-full h-32&quot; /&gt;
+              ) : dailyData?.items?.length === 0 ? (
+                &lt;div className=&quot;text-center py-8 text-muted-foreground border border-dashed rounded-lg&quot;&gt;ไม่มีรายการซ่อมในวันนี้&lt;/div&gt;
+              ) : (
+                &lt;div className=&quot;overflow-x-auto&quot;&gt;
+                  &lt;table className=&quot;w-full text-sm text-left&quot;&gt;
+                    &lt;thead className=&quot;text-xs text-muted-foreground bg-muted/50 uppercase&quot;&gt;
+                      &lt;tr&gt;
+                        &lt;th className=&quot;px-4 py-3 font-medium&quot;&gt;รายการ&lt;/th&gt;
+                        &lt;th className=&quot;px-4 py-3 font-medium text-right&quot;&gt;รายรับ&lt;/th&gt;
+                        &lt;th className=&quot;px-4 py-3 font-medium text-right&quot;&gt;ต้นทุน&lt;/th&gt;
+                        &lt;th className=&quot;px-4 py-3 font-medium text-right&quot;&gt;กำไร&lt;/th&gt;
+                      &lt;/tr&gt;
+                    &lt;/thead&gt;
+                    &lt;tbody className=&quot;divide-y divide-border&quot;&gt;
+                      {dailyData?.items?.map((item: any, i: number) =&gt; (
+                        &lt;tr key={i} className=&quot;hover:bg-muted/50 transition-colors&quot;&gt;
+                          &lt;td className=&quot;px-4 py-3&quot;&gt;{item.label}&lt;/td&gt;
+                          &lt;td className=&quot;px-4 py-3 text-right text-green-600 font-medium&quot;&gt;฿{item.revenue?.toLocaleString() || 0}&lt;/td&gt;
+                          &lt;td className=&quot;px-4 py-3 text-right text-red-600&quot;&gt;฿{item.cost?.toLocaleString() || 0}&lt;/td&gt;
+                          &lt;td className=&quot;px-4 py-3 text-right text-amber-600 font-medium&quot;&gt;฿{item.profit?.toLocaleString() || 0}&lt;/td&gt;
+                        &lt;/tr&gt;
+                      ))}
+                    &lt;/tbody&gt;
+                  &lt;/table&gt;
+                &lt;/div&gt;
+              )}
+            &lt;/CardContent&gt;
+          &lt;/Card&gt;
+        &lt;/TabsContent&gt;
+        
+        {/* MONTHLY */}
+        &lt;TabsContent value=&quot;monthly&quot; className=&quot;mt-6 space-y-6&quot;&gt;
+          &lt;div className=&quot;flex items-center gap-4 max-w-sm&quot;&gt;
+            &lt;div className=&quot;flex-1&quot;&gt;
+              &lt;label className=&quot;text-sm font-medium mb-1 block&quot;&gt;เดือน&lt;/label&gt;
+              &lt;select 
+                className=&quot;flex h-10 w-full rounded-md border border-input bg-card px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2&quot;
+                value={monthlyMonth}
+                onChange={(e) =&gt; setMonthlyMonth(Number(e.target.value))}
+              &gt;
+                {Array.from({ length: 12 }).map((_, i) =&gt; {
+                  const d = new Date();
+                  d.setMonth(i);
+                  return &lt;option key={i} value={i + 1}&gt;{format(d, &quot;MMMM&quot;, { locale: th })}&lt;/option&gt;
+                })}
+              &lt;/select&gt;
+            &lt;/div&gt;
+            &lt;div className=&quot;flex-1&quot;&gt;
+              &lt;label className=&quot;text-sm font-medium mb-1 block&quot;&gt;ปี (ค.ศ.)&lt;/label&gt;
+              &lt;Input 
+                type=&quot;number&quot; 
+                value={monthlyYear} 
+                onChange={(e) =&gt; setMonthlyYear(Number(e.target.value))} 
+                className=&quot;bg-card&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;SummaryCards data={monthlyData} loading={monthlyLoading} /&gt;
+        &lt;/TabsContent&gt;
+        
+        {/* YEARLY */}
+        &lt;TabsContent value=&quot;yearly&quot; className=&quot;mt-6 space-y-6&quot;&gt;
+          &lt;div className=&quot;flex items-center gap-4 max-w-xs&quot;&gt;
+            &lt;div className=&quot;flex-1&quot;&gt;
+              &lt;label className=&quot;text-sm font-medium mb-1 block&quot;&gt;ปี (ค.ศ.)&lt;/label&gt;
+              &lt;Input 
+                type=&quot;number&quot; 
+                value={yearlyYear} 
+                onChange={(e) =&gt; setYearlyYear(Number(e.target.value))} 
+                className=&quot;bg-card&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;SummaryCards data={yearlyData} loading={yearlyLoading} /&gt;
+        &lt;/TabsContent&gt;
+      &lt;/Tabs&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="📄-หน้าต่างๆ-Pages-pages-track_tsx">
+  <div class="file-header">📄 pages/track.tsx</div>
+  <pre><code class="language-typescript">import { useState } from &quot;react&quot;;
+import { useTrackRepair, getTrackRepairQueryKey } from &quot;@workspace/api-client-react&quot;;
+import { Smartphone, Clock, CheckCircle, Send, Wrench, AlertCircle, Search } from &quot;lucide-react&quot;;
+import { STATUS_MAP } from &quot;@/lib/constants&quot;;
+
+const STATUS_ICONS: Record&lt;string, typeof Search&gt; = {
+  received: Clock,
+  repairing: Wrench,
+  repaired: CheckCircle,
+  returned: Send,
+  claim_received: AlertCircle,
+  claim_repairing: Wrench,
+  claim_repaired: CheckCircle,
+  claim_returned: Send,
+};
+
+const STATUS_STEP: Record&lt;string, number&gt; = {
+  received: 1,
+  repairing: 2,
+  repaired: 3,
+  returned: 4,
+  claim_received: 1,
+  claim_repairing: 2,
+  claim_repaired: 3,
+  claim_returned: 4,
+};
+
+function StatusTimeline({ status }: { status: string }) {
+  const isClaim = status.startsWith(&quot;claim_&quot;);
+  const currentStep = STATUS_STEP[status] ?? 1;
+  const steps = isClaim
+    ? [
+        { label: &quot;รับเคลม&quot;, step: 1 },
+        { label: &quot;กำลังซ่อม&quot;, step: 2 },
+        { label: &quot;ซ่อมเสร็จ&quot;, step: 3 },
+        { label: &quot;ส่งคืนแล้ว&quot;, step: 4 },
+      ]
+    : [
+        { label: &quot;รับเครื่อง&quot;, step: 1 },
+        { label: &quot;กำลังซ่อม&quot;, step: 2 },
+        { label: &quot;ซ่อมเสร็จ&quot;, step: 3 },
+        { label: &quot;ส่งคืนแล้ว&quot;, step: 4 },
+      ];
+
+  return (
+    &lt;div className=&quot;flex items-center gap-0 mt-5 w-full py-2&quot;&gt;
+      {steps.map((s, i) =&gt; (
+        &lt;div key={s.step} className=&quot;flex items-center flex-1 min-w-0&quot;&gt;
+          &lt;div className=&quot;flex flex-col items-center flex-shrink-0&quot;&gt;
+            &lt;div
+              className={`w-11 h-11 rounded-full flex items-center justify-center text-base font-bold border-2 transition-all ${
+                s.step &lt; currentStep
+                  ? &quot;bg-green-500 border-green-500 text-white&quot;
+                  : s.step === currentStep
+                  ? &quot;bg-primary border-primary text-white shadow-lg scale-110&quot;
+                  : &quot;bg-muted border-border text-muted-foreground&quot;
+              }`}
+            &gt;
+              {s.step &lt; currentStep ? &quot;✓&quot; : s.step}
+            &lt;/div&gt;
+            &lt;span
+              className={`text-sm mt-2 text-center leading-tight font-medium ${
+                s.step === currentStep
+                  ? &quot;text-primary font-bold&quot;
+                  : s.step &lt; currentStep
+                  ? &quot;text-green-600&quot;
+                  : &quot;text-muted-foreground&quot;
+              }`}
+              style={{ maxWidth: 68 }}
+            &gt;
+              {s.label}
+            &lt;/span&gt;
+          &lt;/div&gt;
+          {i &lt; steps.length - 1 &amp;&amp; (
+            &lt;div
+              className={`flex-1 h-1 mx-1 rounded-full transition-all ${
+                s.step &lt; currentStep ? &quot;bg-green-400&quot; : &quot;bg-border&quot;
+              }`}
+            /&gt;
+          )}
+        &lt;/div&gt;
+      ))}
+    &lt;/div&gt;
+  );
+}
+
+export default function TrackPage() {
+  const [query, setQuery] = useState(&quot;&quot;);
+  const [submitted, setSubmitted] = useState(&quot;&quot;);
+
+  const { data, isFetching, isError } = useTrackRepair(
+    { q: submitted },
+    { query: { enabled: !!submitted, queryKey: getTrackRepairQueryKey({ q: submitted }) } }
+  );
+
+  const handleSearch = (e: React.FormEvent) =&gt; {
+    e.preventDefault();
+    if (query.trim()) setSubmitted(query.trim());
+  };
+
+  const hasResults = data &amp;&amp; data.length &gt; 0;
+
+  return (
+    &lt;div className=&quot;min-h-screen&quot; style={{ background: &quot;linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%)&quot; }}&gt;
+      {/* Header */}
+      &lt;header style={{ background: &quot;linear-gradient(90deg, #ea580c, #f97316)&quot; }} className=&quot;py-8 px-4 text-white text-center shadow-md&quot;&gt;
+        &lt;div className=&quot;flex items-center justify-center gap-3 mb-2&quot;&gt;
+          &lt;Smartphone className=&quot;h-10 w-10&quot; /&gt;
+          &lt;span className=&quot;text-2xl font-bold tracking-tight&quot;&gt;ศูนย์ซ่อมมือถือรัตภูมิ&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;p className=&quot;text-orange-100 text-base&quot;&gt;By ฟู่เฮงโมบาย&lt;/p&gt;
+      &lt;/header&gt;
+
+      &lt;div className=&quot;max-w-lg mx-auto px-4 py-6&quot;&gt;
+        {/* Search Box */}
+        &lt;div className=&quot;bg-white rounded-3xl shadow-lg p-6 mb-6&quot;&gt;
+          &lt;h2 className=&quot;text-2xl font-bold text-center mb-1&quot;&gt;ตรวจสอบสถานะงานซ่อม&lt;/h2&gt;
+          &lt;p className=&quot;text-base text-muted-foreground text-center mb-5&quot;&gt;กรอกเลขที่งาน หรือเบอร์โทรศัพท์&lt;/p&gt;
+          &lt;form onSubmit={handleSearch} className=&quot;flex flex-col gap-3&quot;&gt;
+            &lt;input
+              value={query}
+              onChange={(e) =&gt; setQuery(e.target.value)}
+              placeholder=&quot;เช่น JOB20260001 หรือ 08x-xxx-xxxx&quot;
+              className=&quot;w-full border-2 border-orange-200 rounded-2xl px-5 py-4 text-xl focus:outline-none focus:border-orange-400 bg-orange-50 placeholder:text-orange-300 font-medium&quot;
+              autoComplete=&quot;off&quot;
+              inputMode=&quot;text&quot;
+              style={{ fontSize: 20 }}
+            /&gt;
+            &lt;button
+              type=&quot;submit&quot;
+              disabled={isFetching || !query.trim()}
+              className=&quot;w-full rounded-2xl py-5 text-xl font-bold text-white flex items-center justify-center gap-3 transition-all active:scale-95 disabled:opacity-50&quot;
+              style={{ background: &quot;linear-gradient(90deg, #ea580c, #f97316)&quot;, fontSize: 20, minHeight: 68 }}
+            &gt;
+              {isFetching ? (
+                &lt;span className=&quot;w-7 h-7 border-3 border-white/40 border-t-white rounded-full animate-spin inline-block&quot; style={{ borderWidth: 3 }} /&gt;
+              ) : (
+                &lt;Search className=&quot;h-7 w-7&quot; /&gt;
+              )}
+              {isFetching ? &quot;กำลังค้นหา...&quot; : &quot;ค้นหาสถานะ&quot;}
+            &lt;/button&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+
+        {/* Error */}
+        {isError &amp;&amp; (
+          &lt;div className=&quot;bg-red-50 border-2 border-red-200 rounded-2xl p-5 text-center text-red-600 text-lg font-medium&quot;&gt;
+            เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง
+          &lt;/div&gt;
+        )}
+
+        {/* Not found */}
+        {submitted &amp;&amp; !isFetching &amp;&amp; !isError &amp;&amp; !hasResults &amp;&amp; (
+          &lt;div className=&quot;bg-white rounded-3xl shadow p-10 text-center text-muted-foreground&quot;&gt;
+            &lt;Search className=&quot;h-16 w-16 mx-auto mb-4 opacity-25&quot; /&gt;
+            &lt;p className=&quot;text-xl font-bold mb-1&quot;&gt;ไม่พบข้อมูลงานซ่อม&lt;/p&gt;
+            &lt;p className=&quot;text-base mt-1&quot;&gt;ลองตรวจสอบเลขที่งานหรือเบอร์โทรอีกครั้ง&lt;/p&gt;
+          &lt;/div&gt;
+        )}
+
+        {/* Results */}
+        {hasResults &amp;&amp; (
+          &lt;div className=&quot;space-y-5&quot;&gt;
+            {data.map((repair) =&gt; {
+              const statusConfig = STATUS_MAP[repair.status] || { label: repair.status, color: &quot;bg-gray-100 text-gray-800&quot; };
+              const StatusIcon = STATUS_ICONS[repair.status] ?? Clock;
+              const isClaim = repair.status.startsWith(&quot;claim_&quot;);
+
+              return (
+                &lt;div key={repair.jobNumber} className=&quot;bg-white rounded-3xl shadow-lg overflow-hidden&quot;&gt;
+                  {/* Top bar */}
+                  &lt;div
+                    className=&quot;px-6 py-4 flex items-center justify-between&quot;
+                    style={{ background: isClaim ? &quot;#f3e8ff&quot; : &quot;#fff7ed&quot;, borderBottom: &quot;2px solid #e5e7eb&quot; }}
+                  &gt;
+                    &lt;div&gt;
+                      &lt;span className=&quot;text-sm text-muted-foreground font-medium&quot;&gt;เลขที่งาน&lt;/span&gt;
+                      &lt;p className=&quot;font-mono font-bold text-xl leading-tight&quot;&gt;{repair.jobNumber}&lt;/p&gt;
+                    &lt;/div&gt;
+                    &lt;span className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-base font-bold border-2 ${statusConfig.color}`}&gt;
+                      &lt;StatusIcon className=&quot;h-5 w-5&quot; /&gt;
+                      {statusConfig.label}
+                    &lt;/span&gt;
+                  &lt;/div&gt;
+
+                  &lt;div className=&quot;px-6 py-5 space-y-4&quot;&gt;
+                    {/* Device Info */}
+                    &lt;div className=&quot;flex items-start gap-4&quot;&gt;
+                      &lt;div className=&quot;bg-orange-100 rounded-2xl p-3 flex-shrink-0&quot;&gt;
+                        &lt;Smartphone className=&quot;h-7 w-7 text-primary&quot; /&gt;
+                      &lt;/div&gt;
+                      &lt;div&gt;
+                        &lt;p className=&quot;font-bold text-xl&quot;&gt;{repair.phoneModel}&lt;/p&gt;
+                        &lt;p className=&quot;text-base text-muted-foreground mt-1&quot;&gt;{repair.symptoms}&lt;/p&gt;
+                      &lt;/div&gt;
+                    &lt;/div&gt;
+
+                    {/* Timeline */}
+                    &lt;StatusTimeline status={repair.status} /&gt;
+
+                    {/* Parts &amp; Detail */}
+                    {(repair.parts || repair.repairDetail) &amp;&amp; (
+                      &lt;div className=&quot;mt-2 pt-4 border-t-2 space-y-3&quot;&gt;
+                        {repair.parts &amp;&amp; (
+                          &lt;div className=&quot;text-base&quot;&gt;
+                            &lt;span className=&quot;font-bold text-muted-foreground&quot;&gt;อะไหล่ที่ใช้: &lt;/span&gt;
+                            &lt;span&gt;{repair.parts}&lt;/span&gt;
+                          &lt;/div&gt;
+                        )}
+                        {repair.repairDetail &amp;&amp; (
+                          &lt;div className=&quot;text-base&quot;&gt;
+                            &lt;span className=&quot;font-bold text-muted-foreground&quot;&gt;รายละเอียดการซ่อม: &lt;/span&gt;
+                            &lt;span&gt;{repair.repairDetail}&lt;/span&gt;
+                          &lt;/div&gt;
+                        )}
+                      &lt;/div&gt;
+                    )}
+
+                    {/* Price &amp; Date */}
+                    &lt;div className=&quot;flex items-center justify-between pt-3 border-t-2&quot;&gt;
+                      &lt;div className=&quot;text-sm text-muted-foreground&quot;&gt;
+                        &lt;div&gt;รับเครื่อง: {new Date(repair.createdAt).toLocaleDateString(&quot;th-TH&quot;, { day: &quot;2-digit&quot;, month: &quot;short&quot;, year: &quot;numeric&quot; })}&lt;/div&gt;
+                        {repair.updatedAt &amp;&amp; repair.updatedAt !== repair.createdAt &amp;&amp; (
+                          &lt;div&gt;อัปเดต: {new Date(repair.updatedAt).toLocaleDateString(&quot;th-TH&quot;, { day: &quot;2-digit&quot;, month: &quot;short&quot;, year: &quot;numeric&quot; })}&lt;/div&gt;
+                        )}
+                      &lt;/div&gt;
+                      {repair.price !== null &amp;&amp; repair.price !== undefined ? (
+                        &lt;span className=&quot;font-bold text-primary text-2xl&quot;&gt;฿{repair.price.toLocaleString()}&lt;/span&gt;
+                      ) : (
+                        &lt;span className=&quot;text-amber-600 font-bold text-base bg-amber-50 border-2 border-amber-200 rounded-xl px-3 py-1.5&quot;&gt;รอแจ้งราคา&lt;/span&gt;
+                      )}
+                    &lt;/div&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              );
+            })}
+          &lt;/div&gt;
+        )}
+
+        &lt;p className=&quot;text-center text-sm text-muted-foreground mt-8 pb-6&quot;&gt;
+          มีข้อสงสัยกรุณาติดต่อร้านโดยตรง
+        &lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="📄-หน้าต่างๆ-Pages-pages-settings_tsx">
+  <div class="file-header">📄 pages/settings.tsx</div>
+  <pre><code class="language-typescript">import { useState } from &quot;react&quot;;
+import { KeyRound, Eye, EyeOff, ShieldCheck } from &quot;lucide-react&quot;;
+import { Button } from &quot;@/components/ui/button&quot;;
+import { Input } from &quot;@/components/ui/input&quot;;
+import { Label } from &quot;@/components/ui/label&quot;;
+import { useToast } from &quot;@/hooks/use-toast&quot;;
+
+export default function SettingsPage() {
+  const { toast } = useToast();
+  const [currentPassword, setCurrentPassword] = useState(&quot;&quot;);
+  const [newPassword, setNewPassword] = useState(&quot;&quot;);
+  const [confirmPassword, setConfirmPassword] = useState(&quot;&quot;);
+  const [showCurrent, setShowCurrent] = useState(false);
+  const [showNew, setShowNew] = useState(false);
+  const [showConfirm, setShowConfirm] = useState(false);
+  const [loading, setLoading] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) =&gt; {
+    e.preventDefault();
+
+    if (newPassword.length &lt; 6) {
+      toast({ title: &quot;รหัสผ่านสั้นเกินไป&quot;, description: &quot;ต้องมีอย่างน้อย 6 ตัวอักษร&quot;, variant: &quot;destructive&quot; });
+      return;
+    }
+    if (newPassword !== confirmPassword) {
+      toast({ title: &quot;รหัสผ่านไม่ตรงกัน&quot;, description: &quot;รหัสผ่านใหม่และยืนยันรหัสผ่านต้องเหมือนกัน&quot;, variant: &quot;destructive&quot; });
+      return;
+    }
+
+    setLoading(true);
+    try {
+      const res = await fetch(&quot;/api/auth/change-password&quot;, {
+        method: &quot;POST&quot;,
+        headers: { &quot;Content-Type&quot;: &quot;application/json&quot; },
+        credentials: &quot;include&quot;,
+        body: JSON.stringify({ currentPassword, newPassword }),
+      });
+      const data = await res.json() as { ok?: boolean; error?: string };
+      if (!res.ok) {
+        toast({ title: &quot;เกิดข้อผิดพลาด&quot;, description: data.error ?? &quot;ลองใหม่อีกครั้ง&quot;, variant: &quot;destructive&quot; });
+      } else {
+        toast({ title: &quot;เปลี่ยนรหัสผ่านสำเร็จ ✓&quot;, description: &quot;รหัสผ่านของคุณถูกอัปเดตแล้ว&quot; });
+        setCurrentPassword(&quot;&quot;);
+        setNewPassword(&quot;&quot;);
+        setConfirmPassword(&quot;&quot;);
+      }
+    } catch {
+      toast({ title: &quot;เกิดข้อผิดพลาด&quot;, description: &quot;ไม่สามารถเชื่อมต่อเซิร์ฟเวอร์ได้&quot;, variant: &quot;destructive&quot; });
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    &lt;div className=&quot;p-4 md:p-8 max-w-lg mx-auto&quot;&gt;
+      &lt;div className=&quot;flex items-center gap-3 mb-6&quot;&gt;
+        &lt;div className=&quot;bg-primary/10 rounded-xl p-3&quot;&gt;
+          &lt;KeyRound className=&quot;h-6 w-6 text-primary&quot; /&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;h1 className=&quot;text-2xl font-bold&quot;&gt;ตั้งค่าบัญชี&lt;/h1&gt;
+          &lt;p className=&quot;text-muted-foreground text-sm&quot;&gt;เปลี่ยนรหัสผ่านแอดมิน&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div className=&quot;bg-card border rounded-2xl p-6 shadow-sm&quot;&gt;
+        &lt;div className=&quot;flex items-center gap-2 mb-5 text-sm text-muted-foreground bg-muted/50 rounded-xl px-4 py-3&quot;&gt;
+          &lt;ShieldCheck className=&quot;h-4 w-4 text-green-600 flex-shrink-0&quot; /&gt;
+          &lt;span&gt;รหัสผ่านจะถูกเข้ารหัสอย่างปลอดภัยก่อนบันทึก&lt;/span&gt;
+        &lt;/div&gt;
+
+        &lt;form onSubmit={handleSubmit} className=&quot;space-y-5&quot;&gt;
+          &lt;div className=&quot;space-y-1.5&quot;&gt;
+            &lt;Label htmlFor=&quot;current&quot;&gt;รหัสผ่านปัจจุบัน&lt;/Label&gt;
+            &lt;div className=&quot;relative&quot;&gt;
+              &lt;Input
+                id=&quot;current&quot;
+                type={showCurrent ? &quot;text&quot; : &quot;password&quot;}
+                value={currentPassword}
+                onChange={(e) =&gt; setCurrentPassword(e.target.value)}
+                placeholder=&quot;รหัสผ่านปัจจุบัน&quot;
+                required
+                className=&quot;h-12 text-base pr-11&quot;
+              /&gt;
+              &lt;button
+                type=&quot;button&quot;
+                onClick={() =&gt; setShowCurrent((v) =&gt; !v)}
+                className=&quot;absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground&quot;
+              &gt;
+                {showCurrent ? &lt;EyeOff className=&quot;h-5 w-5&quot; /&gt; : &lt;Eye className=&quot;h-5 w-5&quot; /&gt;}
+              &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div className=&quot;space-y-1.5&quot;&gt;
+            &lt;Label htmlFor=&quot;new&quot;&gt;รหัสผ่านใหม่&lt;/Label&gt;
+            &lt;div className=&quot;relative&quot;&gt;
+              &lt;Input
+                id=&quot;new&quot;
+                type={showNew ? &quot;text&quot; : &quot;password&quot;}
+                value={newPassword}
+                onChange={(e) =&gt; setNewPassword(e.target.value)}
+                placeholder=&quot;อย่างน้อย 6 ตัวอักษร&quot;
+                required
+                className=&quot;h-12 text-base pr-11&quot;
+              /&gt;
+              &lt;button
+                type=&quot;button&quot;
+                onClick={() =&gt; setShowNew((v) =&gt; !v)}
+                className=&quot;absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground&quot;
+              &gt;
+                {showNew ? &lt;EyeOff className=&quot;h-5 w-5&quot; /&gt; : &lt;Eye className=&quot;h-5 w-5&quot; /&gt;}
+              &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div className=&quot;space-y-1.5&quot;&gt;
+            &lt;Label htmlFor=&quot;confirm&quot;&gt;ยืนยันรหัสผ่านใหม่&lt;/Label&gt;
+            &lt;div className=&quot;relative&quot;&gt;
+              &lt;Input
+                id=&quot;confirm&quot;
+                type={showConfirm ? &quot;text&quot; : &quot;password&quot;}
+                value={confirmPassword}
+                onChange={(e) =&gt; setConfirmPassword(e.target.value)}
+                placeholder=&quot;ยืนยันรหัสผ่านใหม่&quot;
+                required
+                className={`h-12 text-base pr-11 ${
+                  confirmPassword &amp;&amp; confirmPassword !== newPassword ? &quot;border-red-400 focus-visible:ring-red-400&quot; : &quot;&quot;
+                }`}
+              /&gt;
+              &lt;button
+                type=&quot;button&quot;
+                onClick={() =&gt; setShowConfirm((v) =&gt; !v)}
+                className=&quot;absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground&quot;
+              &gt;
+                {showConfirm ? &lt;EyeOff className=&quot;h-5 w-5&quot; /&gt; : &lt;Eye className=&quot;h-5 w-5&quot; /&gt;}
+              &lt;/button&gt;
+            &lt;/div&gt;
+            {confirmPassword &amp;&amp; confirmPassword !== newPassword &amp;&amp; (
+              &lt;p className=&quot;text-sm text-red-500&quot;&gt;รหัสผ่านไม่ตรงกัน&lt;/p&gt;
+            )}
+          &lt;/div&gt;
+
+          &lt;Button
+            type=&quot;submit&quot;
+            className=&quot;w-full h-12 text-base&quot;
+            disabled={loading || !currentPassword || !newPassword || !confirmPassword}
+          &gt;
+            {loading ? (
+              &lt;span className=&quot;w-5 h-5 border-2 border-white/40 border-t-white rounded-full animate-spin&quot; /&gt;
+            ) : (
+              &quot;บันทึกรหัสผ่านใหม่&quot;
+            )}
+          &lt;/Button&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="📄-หน้าต่างๆ-Pages-pages-not-found_tsx">
+  <div class="file-header">📄 pages/not-found.tsx</div>
+  <pre><code class="language-typescript">import { Card, CardContent } from &quot;@/components/ui/card&quot;;
+import { AlertCircle } from &quot;lucide-react&quot;;
+
+export default function NotFound() {
+  return (
+    &lt;div className=&quot;min-h-screen w-full flex items-center justify-center bg-gray-50&quot;&gt;
+      &lt;Card className=&quot;w-full max-w-md mx-4&quot;&gt;
+        &lt;CardContent className=&quot;pt-6&quot;&gt;
+          &lt;div className=&quot;flex mb-4 gap-2&quot;&gt;
+            &lt;AlertCircle className=&quot;h-8 w-8 text-red-500&quot; /&gt;
+            &lt;h1 className=&quot;text-2xl font-bold text-gray-900&quot;&gt;404 Page Not Found&lt;/h1&gt;
+          &lt;/div&gt;
+
+          &lt;p className=&quot;mt-4 text-sm text-gray-600&quot;&gt;
+            Did you forget to add the page to the router?
+          &lt;/p&gt;
+        &lt;/CardContent&gt;
+      &lt;/Card&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div><h2 id="🧩-Components">🧩 Components</h2>
+<div class="file-block" id="🧩-Components-components-layout_tsx">
+  <div class="file-header">📄 components/layout.tsx</div>
+  <pre><code class="language-typescript">import { Link, useLocation } from &quot;wouter&quot;;
+import { LayoutDashboard, PenTool, CircleDollarSign, Menu, X, Globe, LogOut, Settings } from &quot;lucide-react&quot;;
+import { useState } from &quot;react&quot;;
+import { Button } from &quot;@/components/ui/button&quot;;
+
+interface LayoutProps {
+  children: React.ReactNode;
+  onLogout?: () =&gt; void;
+}
+
+export function Layout({ children, onLogout }: LayoutProps) {
+  const [location] = useLocation();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const navigation = [
+    { name: &quot;ภาพรวม&quot;, href: &quot;/&quot;, icon: LayoutDashboard },
+    { name: &quot;รายการซ่อม&quot;, href: &quot;/repairs&quot;, icon: PenTool },
+    { name: &quot;สรุปรายได้&quot;, href: &quot;/income&quot;, icon: CircleDollarSign },
+    { name: &quot;ตั้งค่าบัญชี&quot;, href: &quot;/settings&quot;, icon: Settings },
+  ];
+
+  return (
+    &lt;div className=&quot;min-h-screen bg-muted/30&quot;&gt;
+      {/* Mobile Header */}
+      &lt;header className=&quot;sticky top-0 z-30 flex h-14 items-center justify-between border-b bg-primary px-4 sm:hidden&quot;&gt;
+        &lt;div className=&quot;flex items-center gap-2&quot;&gt;
+          &lt;span className=&quot;text-lg font-bold text-primary-foreground&quot;&gt;ฟู่เฮงโมบาย&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;Button
+          variant=&quot;ghost&quot;
+          size=&quot;icon&quot;
+          className=&quot;text-primary-foreground hover:bg-primary/90 hover:text-primary-foreground&quot;
+          onClick={() =&gt; setMobileMenuOpen(!mobileMenuOpen)}
+        &gt;
+          {mobileMenuOpen ? &lt;X className=&quot;h-6 w-6&quot; /&gt; : &lt;Menu className=&quot;h-6 w-6&quot; /&gt;}
+        &lt;/Button&gt;
+      &lt;/header&gt;
+
+      {/* Desktop Sidebar &amp; Mobile Menu */}
+      &lt;div className=&quot;flex flex-1 h-[calc(100vh-3.5rem)] sm:h-screen&quot;&gt;
+        &lt;aside
+          className={`fixed inset-y-0 left-0 z-20 w-64 flex-col border-r bg-sidebar sm:static sm:flex transition-transform duration-300 ${
+            mobileMenuOpen ? &quot;translate-x-0&quot; : &quot;-translate-x-full sm:translate-x-0&quot;
+          }`}
+        &gt;
+          &lt;div className=&quot;flex h-14 items-center border-b px-4 bg-primary text-primary-foreground hidden sm:flex&quot;&gt;
+            &lt;span className=&quot;text-lg font-bold&quot;&gt;ศูนย์ซ่อมมือถือรัตภูมิ&lt;br/&gt;&lt;span className=&quot;text-xs&quot;&gt;By ฟู่เฮงโมบาย&lt;/span&gt;&lt;/span&gt;
+          &lt;/div&gt;
+          &lt;nav className=&quot;flex-1 space-y-1 p-4&quot;&gt;
+            {navigation.map((item) =&gt; {
+              const isActive = location === item.href || (item.href !== &quot;/&quot; &amp;&amp; location.startsWith(item.href));
+              return (
+                &lt;Link key={item.name} href={item.href}&gt;
+                  &lt;div
+                    onClick={() =&gt; setMobileMenuOpen(false)}
+                    className={`flex items-center gap-3 rounded-md px-3 py-2 text-sm font-medium cursor-pointer transition-colors ${
+                      isActive
+                        ? &quot;bg-primary text-primary-foreground&quot;
+                        : &quot;text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground&quot;
+                    }`}
+                  &gt;
+                    &lt;item.icon className=&quot;h-5 w-5&quot; /&gt;
+                    {item.name}
+                  &lt;/div&gt;
+                &lt;/Link&gt;
+              );
+            })}
+
+            {/* Divider + Public Track Link + Logout */}
+            &lt;div className=&quot;pt-3 mt-3 border-t border-sidebar-border space-y-1&quot;&gt;
+              &lt;Link href=&quot;/track&quot;&gt;
+                &lt;div
+                  onClick={() =&gt; setMobileMenuOpen(false)}
+                  className=&quot;flex items-center gap-3 rounded-md px-3 py-2 text-sm font-medium cursor-pointer transition-colors text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground&quot;
+                &gt;
+                  &lt;Globe className=&quot;h-5 w-5 text-primary&quot; /&gt;
+                  &lt;span&gt;หน้าลูกค้าตรวจสอบสถานะ&lt;/span&gt;
+                &lt;/div&gt;
+              &lt;/Link&gt;
+
+              {onLogout &amp;&amp; (
+                &lt;button
+                  onClick={async () =&gt; {
+                    await fetch(&quot;/api/auth/logout&quot;, { method: &quot;POST&quot;, credentials: &quot;include&quot; });
+                    onLogout();
+                  }}
+                  className=&quot;w-full flex items-center gap-3 rounded-md px-3 py-2 text-sm font-medium cursor-pointer transition-colors text-red-400 hover:bg-red-900/20 hover:text-red-300&quot;
+                &gt;
+                  &lt;LogOut className=&quot;h-5 w-5&quot; /&gt;
+                  &lt;span&gt;ออกจากระบบ&lt;/span&gt;
+                &lt;/button&gt;
+              )}
+            &lt;/div&gt;
+          &lt;/nav&gt;
+        &lt;/aside&gt;
+
+        {/* Mobile menu overlay */}
+        {mobileMenuOpen &amp;&amp; (
+          &lt;div 
+            className=&quot;fixed inset-0 z-10 bg-black/50 sm:hidden&quot; 
+            onClick={() =&gt; setMobileMenuOpen(false)}
+          /&gt;
+        )}
+
+        &lt;main className=&quot;flex-1 overflow-y-auto w-full&quot;&gt;
+          {children}
+        &lt;/main&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="🧩-Components-components-pattern-lock_tsx">
+  <div class="file-header">📄 components/pattern-lock.tsx</div>
+  <pre><code class="language-typescript">import { useState, useRef, useEffect } from &quot;react&quot;;
+
+interface PatternLockProps {
+  value: string;
+  onChange: (value: string) =&gt; void;
+  disabled?: boolean;
+}
+
+export function PatternLock({ value, onChange, disabled }: PatternLockProps) {
+  const [pattern, setPattern] = useState&lt;number[]&gt;(value ? value.split(&quot;-&quot;).map(Number) : []);
+  const [isDrawing, setIsDrawing] = useState(false);
+  const containerRef = useRef&lt;HTMLDivElement&gt;(null);
+
+  useEffect(() =&gt; {
+    setPattern(value ? value.split(&quot;-&quot;).map(Number) : []);
+  }, [value]);
+
+  const handleStart = (dot: number) =&gt; {
+    if (disabled) return;
+    setIsDrawing(true);
+    setPattern([dot]);
+  };
+
+  const handleEnter = (dot: number) =&gt; {
+    if (disabled || !isDrawing) return;
+    if (!pattern.includes(dot)) {
+      setPattern((prev) =&gt; [...prev, dot]);
+    }
+  };
+
+  const handleEnd = () =&gt; {
+    if (disabled) return;
+    setIsDrawing(false);
+    onChange(pattern.join(&quot;-&quot;));
+  };
+
+  const handleReset = () =&gt; {
+    if (disabled) return;
+    setPattern([]);
+    onChange(&quot;&quot;);
+  };
+
+  return (
+    &lt;div className=&quot;flex flex-col items-center gap-4&quot;&gt;
+      &lt;div 
+        ref={containerRef}
+        className=&quot;relative grid grid-cols-3 gap-6 bg-muted p-8 rounded-xl w-64 h-64 select-none touch-none&quot;
+        onMouseLeave={handleEnd}
+        onMouseUp={handleEnd}
+        onTouchEnd={handleEnd}
+      &gt;
+        {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((dot) =&gt; {
+          const isSelected = pattern.includes(dot);
+          const index = pattern.indexOf(dot);
+          
+          return (
+            &lt;div
+              key={dot}
+              className=&quot;relative flex items-center justify-center w-full h-full&quot;
+              onMouseDown={() =&gt; handleStart(dot)}
+              onMouseEnter={() =&gt; handleEnter(dot)}
+              onTouchStart={() =&gt; handleStart(dot)}
+              onTouchMove={(e) =&gt; {
+                if (!containerRef.current || disabled) return;
+                const touch = e.touches[0];
+                const element = document.elementFromPoint(touch.clientX, touch.clientY);
+                if (element?.getAttribute(&quot;data-dot&quot;)) {
+                  handleEnter(Number(element.getAttribute(&quot;data-dot&quot;)));
+                }
+              }}
+              data-dot={dot}
+            &gt;
+              &lt;div 
+                className={`w-4 h-4 rounded-full transition-all duration-200 pointer-events-none ${
+                  isSelected ? &quot;bg-primary scale-150&quot; : &quot;bg-muted-foreground/30&quot;
+                }`} 
+              /&gt;
+              {isSelected &amp;&amp; (
+                &lt;div className=&quot;absolute -top-6 text-xs font-bold text-primary pointer-events-none&quot;&gt;
+                  {index + 1}
+                &lt;/div&gt;
+              )}
+            &lt;/div&gt;
+          );
+        })}
+      &lt;/div&gt;
+      &lt;div className=&quot;flex justify-between w-64 px-2&quot;&gt;
+        &lt;span className=&quot;text-sm text-muted-foreground&quot;&gt;
+          {pattern.length &gt; 0 ? `รหัส: ${pattern.join(&quot;-&quot;)}` : &quot;วาดรหัสผ่าน&quot;}
+        &lt;/span&gt;
+        &lt;button 
+          type=&quot;button&quot;
+          className=&quot;text-sm text-destructive hover:underline&quot;
+          onClick={handleReset}
+          disabled={disabled}
+        &gt;
+          ล้าง
+        &lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="🧩-Components-components-pin-pad_tsx">
+  <div class="file-header">📄 components/pin-pad.tsx</div>
+  <pre><code class="language-typescript">import { Button } from &quot;@/components/ui/button&quot;;
+import { Delete } from &quot;lucide-react&quot;;
+
+interface PinPadProps {
+  value: string;
+  onChange: (value: string) =&gt; void;
+  disabled?: boolean;
+}
+
+export function PinPad({ value, onChange, disabled }: PinPadProps) {
+  const handlePress = (num: string) =&gt; {
+    if (disabled) return;
+    onChange((value || &quot;&quot;) + num);
+  };
+
+  const handleBackspace = () =&gt; {
+    if (disabled || !value) return;
+    onChange(value.slice(0, -1));
+  };
+
+  const handleClear = () =&gt; {
+    if (disabled) return;
+    onChange(&quot;&quot;);
+  };
+
+  return (
+    &lt;div className=&quot;flex flex-col items-center gap-4 w-64 max-w-full mx-auto&quot;&gt;
+      &lt;div className=&quot;w-full bg-muted rounded-md h-12 flex items-center justify-center text-xl font-bold tracking-widest border border-border&quot;&gt;
+        {value || &lt;span className=&quot;text-muted-foreground/50 text-sm tracking-normal font-normal&quot;&gt;ใส่รหัส PIN&lt;/span&gt;}
+      &lt;/div&gt;
+      
+      &lt;div className=&quot;grid grid-cols-3 gap-3 w-full&quot;&gt;
+        {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((num) =&gt; (
+          &lt;Button
+            key={num}
+            type=&quot;button&quot;
+            variant=&quot;outline&quot;
+            className=&quot;h-14 text-xl font-medium&quot;
+            onClick={() =&gt; handlePress(num.toString())}
+            disabled={disabled}
+          &gt;
+            {num}
+          &lt;/Button&gt;
+        ))}
+        &lt;Button
+          type=&quot;button&quot;
+          variant=&quot;outline&quot;
+          className=&quot;h-14 text-sm text-destructive&quot;
+          onClick={handleClear}
+          disabled={disabled}
+        &gt;
+          ล้าง
+        &lt;/Button&gt;
+        &lt;Button
+          type=&quot;button&quot;
+          variant=&quot;outline&quot;
+          className=&quot;h-14 text-xl font-medium&quot;
+          onClick={() =&gt; handlePress(&quot;0&quot;)}
+          disabled={disabled}
+        &gt;
+          0
+        &lt;/Button&gt;
+        &lt;Button
+          type=&quot;button&quot;
+          variant=&quot;outline&quot;
+          className=&quot;h-14&quot;
+          onClick={handleBackspace}
+          disabled={disabled}
+        &gt;
+          &lt;Delete className=&quot;h-5 w-5&quot; /&gt;
+        &lt;/Button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+</div><h2 id="⚙️-Backend--API-Server-Express">⚙️ Backend — API Server (Express)</h2>
+<div class="file-block" id="⚙️-Backend--API-Server-Express-src-index_ts">
+  <div class="file-header">📄 src/index.ts</div>
+  <pre><code class="language-typescript">import app from &quot;./app&quot;;
+import { logger } from &quot;./lib/logger&quot;;
+
+const rawPort = process.env[&quot;PORT&quot;];
+
+if (!rawPort) {
+  throw new Error(
+    &quot;PORT environment variable is required but was not provided.&quot;,
+  );
+}
+
+const port = Number(rawPort);
+
+if (Number.isNaN(port) || port &lt;= 0) {
+  throw new Error(`Invalid PORT value: &quot;${rawPort}&quot;`);
+}
+
+app.listen(port, (err) =&gt; {
+  if (err) {
+    logger.error({ err }, &quot;Error listening on port&quot;);
+    process.exit(1);
+  }
+
+  logger.info({ port }, &quot;Server listening&quot;);
+});
+</code></pre>
+</div>
+
+<div class="file-block" id="⚙️-Backend--API-Server-Express-src-app_ts">
+  <div class="file-header">📄 src/app.ts</div>
+  <pre><code class="language-typescript">import express, { type Express } from &quot;express&quot;;
+import cors from &quot;cors&quot;;
+import pinoHttp from &quot;pino-http&quot;;
+import session from &quot;express-session&quot;;
+import router from &quot;./routes&quot;;
+import { logger } from &quot;./lib/logger&quot;;
+
+const app: Express = express();
+
+app.use(
+  pinoHttp({
+    logger,
+    serializers: {
+      req(req) {
+        return {
+          id: req.id,
+          method: req.method,
+          url: req.url?.split(&quot;?&quot;)[0],
+        };
+      },
+      res(res) {
+        return {
+          statusCode: res.statusCode,
+        };
+      },
+    },
+  }),
+);
+
+app.use(cors({
+  origin: true,
+  credentials: true,
+}));
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+app.use(
+  session({
+    secret: process.env.SESSION_SECRET || &quot;fallback-secret-change-me&quot;,
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+      secure: false,
+      httpOnly: true,
+      maxAge: 1000 * 60 * 60 * 24 * 7, // 7 days
+    },
+  })
+);
+
+app.use(&quot;/api&quot;, router);
+
+export default app;
+</code></pre>
+</div>
+
+<div class="file-block" id="⚙️-Backend--API-Server-Express-middleware-requireAuth_ts">
+  <div class="file-header">📄 middleware/requireAuth.ts</div>
+  <pre><code class="language-typescript">import { Request, Response, NextFunction } from &quot;express&quot;;
+
+export function requireAuth(req: Request, res: Response, next: NextFunction) {
+  if (req.session?.isAdmin) {
+    return next();
+  }
+  return res.status(401).json({ error: &quot;กรุณาเข้าสู่ระบบก่อน&quot; });
+}
+</code></pre>
+</div>
+
+<div class="file-block" id="⚙️-Backend--API-Server-Express-routes-index_ts">
+  <div class="file-header">📄 routes/index.ts</div>
+  <pre><code class="language-typescript">import { Router, type IRouter } from &quot;express&quot;;
+import healthRouter from &quot;./health&quot;;
+import repairsRouter from &quot;./repairs&quot;;
+import trackRouter from &quot;./track&quot;;
+import authRouter from &quot;./auth&quot;;
+import { requireAuth } from &quot;../middleware/requireAuth&quot;;
+
+const router: IRouter = Router();
+
+router.use(healthRouter);
+
+// Auth routes — public
+router.use(&quot;/auth&quot;, authRouter);
+
+// Public customer tracking
+router.use(&quot;/track&quot;, trackRouter);
+
+// Protected management routes
+router.use(&quot;/repairs&quot;, requireAuth, repairsRouter);
+
+export default router;
+</code></pre>
+</div>
+
+<div class="file-block" id="⚙️-Backend--API-Server-Express-routes-auth_ts">
+  <div class="file-header">📄 routes/auth.ts</div>
+  <pre><code class="language-typescript">import { Router } from &quot;express&quot;;
+import { scrypt, randomBytes, timingSafeEqual } from &quot;crypto&quot;;
+import { promisify } from &quot;util&quot;;
+import { db } from &quot;@workspace/db&quot;;
+import { appSettingsTable } from &quot;@workspace/db&quot;;
+import { eq } from &quot;drizzle-orm&quot;;
+import { requireAuth } from &quot;../middleware/requireAuth.js&quot;;
+
+const router = Router();
+
+const ADMIN_USERNAME = process.env.ADMIN_USERNAME || &quot;admin&quot;;
+const ADMIN_PASSWORD_ENV = process.env.ADMIN_PASSWORD || &quot;&quot;;
+
+declare module &quot;express-session&quot; {
+  interface SessionData {
+    isAdmin: boolean;
+    username: string;
+  }
+}
+
+const scryptAsync = promisify(scrypt);
+
+async function hashPassword(password: string): Promise&lt;string&gt; {
+  const salt = randomBytes(16).toString(&quot;hex&quot;);
+  const hash = (await scryptAsync(password, salt, 64)) as Buffer;
+  return `${salt}:${hash.toString(&quot;hex&quot;)}`;
+}
+
+async function verifyPassword(password: string, stored: string): Promise&lt;boolean&gt; {
+  const [salt, hash] = stored.split(&quot;:&quot;);
+  if (!salt || !hash) return false;
+  const hashBuffer = Buffer.from(hash, &quot;hex&quot;);
+  const derived = (await scryptAsync(password, salt, 64)) as Buffer;
+  if (derived.length !== hashBuffer.length) return false;
+  return timingSafeEqual(hashBuffer, derived);
+}
+
+async function getAdminPasswordHash(): Promise&lt;string | null&gt; {
+  try {
+    const row = await db
+      .select()
+      .from(appSettingsTable)
+      .where(eq(appSettingsTable.key, &quot;admin_password_hash&quot;))
+      .limit(1);
+    return row[0]?.value ?? null;
+  } catch {
+    return null;
+  }
+}
+
+// POST /api/auth/login
+router.post(&quot;/login&quot;, async (req, res) =&gt; {
+  const { username, password } = req.body as { username?: string; password?: string };
+
+  if (!username || !password) {
+    return res.status(400).json({ error: &quot;กรุณากรอกชื่อผู้ใช้และรหัสผ่าน&quot; });
+  }
+
+  if (username !== ADMIN_USERNAME) {
+    return res.status(401).json({ error: &quot;ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง&quot; });
+  }
+
+  // Check DB hash first
+  const storedHash = await getAdminPasswordHash();
+  let valid = false;
+  if (storedHash) {
+    valid = await verifyPassword(password, storedHash);
+  } else {
+    // Fallback to env var (plain compare)
+    valid = password === ADMIN_PASSWORD_ENV;
+  }
+
+  if (!valid) {
+    return res.status(401).json({ error: &quot;ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง&quot; });
+  }
+
+  req.session.isAdmin = true;
+  req.session.username = username;
+  return res.json({ ok: true, username });
+});
+
+// POST /api/auth/logout
+router.post(&quot;/logout&quot;, (req, res) =&gt; {
+  req.session.destroy(() =&gt; {
+    res.json({ ok: true });
+  });
+});
+
+// GET /api/auth/me
+router.get(&quot;/me&quot;, (req, res) =&gt; {
+  if (req.session.isAdmin) {
+    return res.json({ isAdmin: true, username: req.session.username });
+  }
+  return res.status(401).json({ isAdmin: false });
+});
+
+// POST /api/auth/change-password  (protected)
+router.post(&quot;/change-password&quot;, requireAuth, async (req, res) =&gt; {
+  const { currentPassword, newPassword } = req.body as {
+    currentPassword?: string;
+    newPassword?: string;
+  };
+
+  if (!currentPassword || !newPassword) {
+    return res.status(400).json({ error: &quot;กรุณากรอกข้อมูลให้ครบ&quot; });
+  }
+  if (newPassword.length &lt; 6) {
+    return res.status(400).json({ error: &quot;รหัสผ่านใหม่ต้องมีอย่างน้อย 6 ตัวอักษร&quot; });
+  }
+
+  // Verify current password
+  const storedHash = await getAdminPasswordHash();
+  let currentValid = false;
+  if (storedHash) {
+    currentValid = await verifyPassword(currentPassword, storedHash);
+  } else {
+    currentValid = currentPassword === ADMIN_PASSWORD_ENV;
+  }
+
+  if (!currentValid) {
+    return res.status(401).json({ error: &quot;รหัสผ่านปัจจุบันไม่ถูกต้อง&quot; });
+  }
+
+  // Hash and save new password
+  const newHash = await hashPassword(newPassword);
+  await db
+    .insert(appSettingsTable)
+    .values({ key: &quot;admin_password_hash&quot;, value: newHash })
+    .onConflictDoUpdate({
+      target: appSettingsTable.key,
+      set: { value: newHash, updatedAt: new Date() },
+    });
+
+  return res.json({ ok: true });
+});
+
+export default router;
+</code></pre>
+</div>
+
+<div class="file-block" id="⚙️-Backend--API-Server-Express-routes-repairs_ts">
+  <div class="file-header">📄 routes/repairs.ts</div>
+  <pre><code class="language-typescript">import { Router } from &quot;express&quot;;
+import { db, repairsTable, jobCounterTable } from &quot;@workspace/db&quot;;
+import { eq, desc, ilike, or, and, sql } from &quot;drizzle-orm&quot;;
+import {
+  CreateRepairBody,
+  UpdateRepairBody,
+  ListRepairsQueryParams,
+  GetRepairParams,
+  UpdateRepairParams,
+  DeleteRepairParams,
+  GetDailySummaryQueryParams,
+  GetMonthlySummaryQueryParams,
+  GetYearlySummaryQueryParams,
+} from &quot;@workspace/api-zod&quot;;
+
+const router = Router();
+
+async function generateJobNumber(): Promise&lt;string&gt; {
+  const now = new Date();
+  const year = now.getFullYear();
+
+  const existing = await db
+    .select()
+    .from(jobCounterTable)
+    .where(eq(jobCounterTable.year, year))
+    .limit(1);
+
+  let newCount: number;
+  if (existing.length === 0) {
+    await db.insert(jobCounterTable).values({ year, count: 1 });
+    newCount = 1;
+  } else {
+    newCount = existing[0].count + 1;
+    await db
+      .update(jobCounterTable)
+      .set({ count: newCount })
+      .where(eq(jobCounterTable.year, year));
+  }
+
+  const padded = String(newCount).padStart(4, &quot;0&quot;);
+  return `JOB${year}${padded}`;
+}
+
+function calcProfit(price: string | null | undefined, cost: string | null | undefined): string | null {
+  const p = parseFloat(price ?? &quot;0&quot;);
+  const c = parseFloat(cost ?? &quot;0&quot;);
+  if (isNaN(p) &amp;&amp; isNaN(c)) return null;
+  return String((isNaN(p) ? 0 : p) - (isNaN(c) ? 0 : c));
+}
+
+function mapRepair(r: typeof repairsTable.$inferSelect) {
+  return {
+    id: r.id,
+    jobNumber: r.jobNumber,
+    customerName: r.customerName,
+    customerPhone: r.customerPhone ?? null,
+    phoneModel: r.phoneModel,
+    imei: r.imei ?? null,
+    lockCode: r.lockCode ?? null,
+    lockType: r.lockType ?? &quot;none&quot;,
+    symptoms: r.symptoms,
+    parts: r.parts ?? null,
+    repairDetail: r.repairDetail ?? null,
+    cost: r.cost ? parseFloat(r.cost) : null,
+    price: r.price ? parseFloat(r.price) : null,
+    profit: r.profit ? parseFloat(r.profit) : null,
+    status: r.status,
+    technicianNote: r.technicianNote ?? null,
+    createdAt: r.createdAt.toISOString(),
+    updatedAt: r.updatedAt ? r.updatedAt.toISOString() : null,
+  };
+}
+
+// GET /api/repairs
+router.get(&quot;/&quot;, async (req, res) =&gt; {
+  const query = ListRepairsQueryParams.parse(req.query);
+  const conditions = [];
+
+  if (query.status) {
+    conditions.push(eq(repairsTable.status, query.status));
+  }
+
+  if (query.search) {
+    const s = `%${query.search}%`;
+    conditions.push(
+      or(
+        ilike(repairsTable.customerName, s),
+        ilike(repairsTable.phoneModel, s),
+        ilike(repairsTable.jobNumber, s),
+        ilike(repairsTable.imei ?? &quot;&quot;, s)
+      )!
+    );
+  }
+
+  const rows =
+    conditions.length &gt; 0
+      ? await db
+          .select()
+          .from(repairsTable)
+          .where(and(...conditions))
+          .orderBy(desc(repairsTable.createdAt))
+      : await db.select().from(repairsTable).orderBy(desc(repairsTable.createdAt));
+
+  res.json(rows.map(mapRepair));
+});
+
+// POST /api/repairs
+router.post(&quot;/&quot;, async (req, res) =&gt; {
+  const body = CreateRepairBody.parse(req.body);
+  const jobNumber = await generateJobNumber();
+  const profitVal = calcProfit(
+    body.price != null ? String(body.price) : null,
+    body.cost != null ? String(body.cost) : null
+  );
+
+  const [row] = await db
+    .insert(repairsTable)
+    .values({
+      jobNumber,
+      customerName: body.customerName,
+      customerPhone: body.customerPhone ?? null,
+      phoneModel: body.phoneModel,
+      imei: body.imei ?? null,
+      lockCode: body.lockCode ?? null,
+      lockType: body.lockType ?? &quot;none&quot;,
+      symptoms: body.symptoms,
+      parts: body.parts ?? null,
+      repairDetail: body.repairDetail ?? null,
+      cost: body.cost != null ? String(body.cost) : null,
+      price: body.price != null ? String(body.price) : null,
+      profit: profitVal,
+      status: body.status ?? &quot;received&quot;,
+      technicianNote: body.technicianNote ?? null,
+    })
+    .returning();
+
+  res.status(201).json(mapRepair(row));
+});
+
+// GET /api/repairs/stats/overview
+router.get(&quot;/stats/overview&quot;, async (req, res) =&gt; {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  const all = await db.select().from(repairsTable);
+  const todayRows = all.filter((r) =&gt; r.createdAt &gt;= today);
+
+  const byStatus: Record&lt;string, number&gt; = {};
+  for (const r of all) {
+    byStatus[r.status] = (byStatus[r.status] ?? 0) + 1;
+  }
+
+  const pendingStatuses = [&quot;received&quot;, &quot;repairing&quot;, &quot;claim_received&quot;, &quot;claim_repairing&quot;];
+  const pendingCount = all.filter((r) =&gt; pendingStatuses.includes(r.status)).length;
+
+  const todayRevenue = todayRows.reduce((sum, r) =&gt; sum + parseFloat(r.price ?? &quot;0&quot;), 0);
+
+  res.json({
+    total: all.length,
+    byStatus,
+    todayCount: todayRows.length,
+    todayRevenue,
+    pendingCount,
+  });
+});
+
+// GET /api/repairs/summary/daily
+router.get(&quot;/summary/daily&quot;, async (req, res) =&gt; {
+  const query = GetDailySummaryQueryParams.parse(req.query);
+  const targetDate = query.date ? new Date(query.date) : new Date();
+  targetDate.setHours(0, 0, 0, 0);
+  const nextDay = new Date(targetDate);
+  nextDay.setDate(nextDay.getDate() + 1);
+
+  const rows = await db
+    .select()
+    .from(repairsTable)
+    .where(
+      and(
+        sql`${repairsTable.createdAt} &gt;= ${targetDate}`,
+        sql`${repairsTable.createdAt} &lt; ${nextDay}`
+      )
+    );
+
+  const totalRevenue = rows.reduce((s, r) =&gt; s + parseFloat(r.price ?? &quot;0&quot;), 0);
+  const totalCost = rows.reduce((s, r) =&gt; s + parseFloat(r.cost ?? &quot;0&quot;), 0);
+
+  res.json({
+    period: targetDate.toISOString().split(&quot;T&quot;)[0],
+    totalRevenue,
+    totalCost,
+    totalProfit: totalRevenue - totalCost,
+    repairCount: rows.length,
+    items: rows.map((r) =&gt; ({
+      label: r.jobNumber,
+      revenue: parseFloat(r.price ?? &quot;0&quot;),
+      cost: parseFloat(r.cost ?? &quot;0&quot;),
+      profit: parseFloat(r.profit ?? &quot;0&quot;),
+      count: 1,
+    })),
+  });
+});
+
+// GET /api/repairs/summary/monthly
+router.get(&quot;/summary/monthly&quot;, async (req, res) =&gt; {
+  const query = GetMonthlySummaryQueryParams.parse(req.query);
+  const now = new Date();
+  const year = query.year ?? now.getFullYear();
+  const month = query.month ?? now.getMonth() + 1;
+
+  const startDate = new Date(year, month - 1, 1);
+  const endDate = new Date(year, month, 1);
+
+  const rows = await db
+    .select()
+    .from(repairsTable)
+    .where(
+      and(
+        sql`${repairsTable.createdAt} &gt;= ${startDate}`,
+        sql`${repairsTable.createdAt} &lt; ${endDate}`
+      )
+    );
+
+  // Group by day
+  const byDay: Record&lt;string, { revenue: number; cost: number; profit: number; count: number }&gt; = {};
+  for (const r of rows) {
+    const day = r.createdAt.toISOString().split(&quot;T&quot;)[0];
+    if (!byDay[day]) byDay[day] = { revenue: 0, cost: 0, profit: 0, count: 0 };
+    byDay[day].revenue += parseFloat(r.price ?? &quot;0&quot;);
+    byDay[day].cost += parseFloat(r.cost ?? &quot;0&quot;);
+    byDay[day].profit += parseFloat(r.profit ?? &quot;0&quot;);
+    byDay[day].count += 1;
+  }
+
+  const totalRevenue = rows.reduce((s, r) =&gt; s + parseFloat(r.price ?? &quot;0&quot;), 0);
+  const totalCost = rows.reduce((s, r) =&gt; s + parseFloat(r.cost ?? &quot;0&quot;), 0);
+
+  res.json({
+    period: `${year}-${String(month).padStart(2, &quot;0&quot;)}`,
+    totalRevenue,
+    totalCost,
+    totalProfit: totalRevenue - totalCost,
+    repairCount: rows.length,
+    items: Object.entries(byDay).map(([label, v]) =&gt; ({ label, ...v })),
+  });
+});
+
+// GET /api/repairs/summary/yearly
+router.get(&quot;/summary/yearly&quot;, async (req, res) =&gt; {
+  const query = GetYearlySummaryQueryParams.parse(req.query);
+  const year = query.year ?? new Date().getFullYear();
+  const startDate = new Date(year, 0, 1);
+  const endDate = new Date(year + 1, 0, 1);
+
+  const rows = await db
+    .select()
+    .from(repairsTable)
+    .where(
+      and(
+        sql`${repairsTable.createdAt} &gt;= ${startDate}`,
+        sql`${repairsTable.createdAt} &lt; ${endDate}`
+      )
+    );
+
+  const byMonth: Record&lt;string, { revenue: number; cost: number; profit: number; count: number }&gt; = {};
+  for (const r of rows) {
+    const m = r.createdAt.toISOString().substring(0, 7);
+    if (!byMonth[m]) byMonth[m] = { revenue: 0, cost: 0, profit: 0, count: 0 };
+    byMonth[m].revenue += parseFloat(r.price ?? &quot;0&quot;);
+    byMonth[m].cost += parseFloat(r.cost ?? &quot;0&quot;);
+    byMonth[m].profit += parseFloat(r.profit ?? &quot;0&quot;);
+    byMonth[m].count += 1;
+  }
+
+  const totalRevenue = rows.reduce((s, r) =&gt; s + parseFloat(r.price ?? &quot;0&quot;), 0);
+  const totalCost = rows.reduce((s, r) =&gt; s + parseFloat(r.cost ?? &quot;0&quot;), 0);
+
+  res.json({
+    period: String(year),
+    totalRevenue,
+    totalCost,
+    totalProfit: totalRevenue - totalCost,
+    repairCount: rows.length,
+    items: Object.entries(byMonth).map(([label, v]) =&gt; ({ label, ...v })),
+  });
+});
+
+// GET /api/repairs/:id
+router.get(&quot;/:id&quot;, async (req, res) =&gt; {
+  const { id } = GetRepairParams.parse(req.params);
+  const [row] = await db.select().from(repairsTable).where(eq(repairsTable.id, id)).limit(1);
+  if (!row) return res.status(404).json({ error: &quot;Not found&quot; });
+  return res.json(mapRepair(row));
+});
+
+// PATCH /api/repairs/:id
+router.patch(&quot;/:id&quot;, async (req, res) =&gt; {
+  const { id } = UpdateRepairParams.parse(req.params);
+  const body = UpdateRepairBody.parse(req.body);
+
+  const existing = await db.select().from(repairsTable).where(eq(repairsTable.id, id)).limit(1);
+  if (!existing.length) return res.status(404).json({ error: &quot;Not found&quot; });
+
+  const updates: Partial&lt;typeof repairsTable.$inferInsert&gt; = {};
+  if (body.customerName !== undefined) updates.customerName = body.customerName;
+  if (body.customerPhone !== undefined) updates.customerPhone = body.customerPhone;
+  if (body.phoneModel !== undefined) updates.phoneModel = body.phoneModel;
+  if (body.imei !== undefined) updates.imei = body.imei;
+  if (body.lockCode !== undefined) updates.lockCode = body.lockCode;
+  if (body.lockType !== undefined) updates.lockType = body.lockType;
+  if (body.symptoms !== undefined) updates.symptoms = body.symptoms;
+  if (body.parts !== undefined) updates.parts = body.parts;
+  if (body.repairDetail !== undefined) updates.repairDetail = body.repairDetail;
+  if (body.cost !== undefined) updates.cost = body.cost != null ? String(body.cost) : null;
+  if (body.price !== undefined) updates.price = body.price != null ? String(body.price) : null;
+  if (body.status !== undefined) updates.status = body.status;
+  if (body.technicianNote !== undefined) updates.technicianNote = body.technicianNote;
+
+  const priceForCalc = body.price != null ? String(body.price) : existing[0].price;
+  const costForCalc = body.cost != null ? String(body.cost) : existing[0].cost;
+  updates.profit = calcProfit(priceForCalc, costForCalc);
+  updates.updatedAt = new Date();
+
+  const [row] = await db
+    .update(repairsTable)
+    .set(updates)
+    .where(eq(repairsTable.id, id))
+    .returning();
+
+  return res.json(mapRepair(row));
+});
+
+// DELETE /api/repairs/:id
+router.delete(&quot;/:id&quot;, async (req, res) =&gt; {
+  const { id } = DeleteRepairParams.parse(req.params);
+  const existing = await db.select().from(repairsTable).where(eq(repairsTable.id, id)).limit(1);
+  if (!existing.length) return res.status(404).json({ error: &quot;Not found&quot; });
+  await db.delete(repairsTable).where(eq(repairsTable.id, id));
+  return res.status(204).send();
+});
+
+export default router;
+</code></pre>
+</div>
+
+<div class="file-block" id="⚙️-Backend--API-Server-Express-routes-track_ts">
+  <div class="file-header">📄 routes/track.ts</div>
+  <pre><code class="language-typescript">import { Router } from &quot;express&quot;;
+import { db, repairsTable } from &quot;@workspace/db&quot;;
+import { eq, ilike, or } from &quot;drizzle-orm&quot;;
+
+const router = Router();
+
+// GET /api/track?q=&lt;jobNumber or phone&gt;
+router.get(&quot;/&quot;, async (req, res) =&gt; {
+  const q = String(req.query.q ?? &quot;&quot;).trim();
+  if (!q) return res.json([]);
+
+  const pattern = `%${q}%`;
+  const rows = await db
+    .select()
+    .from(repairsTable)
+    .where(
+      or(
+        ilike(repairsTable.jobNumber, pattern),
+        ilike(repairsTable.customerPhone ?? &quot;&quot;, pattern)
+      )
+    );
+
+  const publicRows = rows.map((r) =&gt; ({
+    jobNumber: r.jobNumber,
+    customerName: r.customerName,
+    phoneModel: r.phoneModel,
+    symptoms: r.symptoms,
+    parts: r.parts ?? null,
+    repairDetail: r.repairDetail ?? null,
+    status: r.status,
+    price: r.price ? parseFloat(r.price) : null,
+    createdAt: r.createdAt.toISOString(),
+    updatedAt: r.updatedAt ? r.updatedAt.toISOString() : null,
+  }));
+
+  return res.json(publicRows);
+});
+
+export default router;
+</code></pre>
+</div>
+
+<div class="file-block" id="⚙️-Backend--API-Server-Express-routes-health_ts">
+  <div class="file-header">📄 routes/health.ts</div>
+  <pre><code class="language-typescript">import { Router, type IRouter } from &quot;express&quot;;
+import { HealthCheckResponse } from &quot;@workspace/api-zod&quot;;
+
+const router: IRouter = Router();
+
+router.get(&quot;/healthz&quot;, (_req, res) =&gt; {
+  const data = HealthCheckResponse.parse({ status: &quot;ok&quot; });
+  res.json(data);
+});
+
+export default router;
+</code></pre>
+</div>
+
+<div class="file-block" id="⚙️-Backend--API-Server-Express-lib-logger_ts">
+  <div class="file-header">📄 lib/logger.ts</div>
+  <pre><code class="language-typescript">import pino from &quot;pino&quot;;
+
+const isProduction = process.env.NODE_ENV === &quot;production&quot;;
+
+export const logger = pino({
+  level: process.env.LOG_LEVEL ?? &quot;info&quot;,
+  redact: [
+    &quot;req.headers.authorization&quot;,
+    &quot;req.headers.cookie&quot;,
+    &quot;res.headers[&#x27;set-cookie&#x27;]&quot;,
+  ],
+  ...(isProduction
+    ? {}
+    : {
+        transport: {
+          target: &quot;pino-pretty&quot;,
+          options: { colorize: true },
+        },
+      }),
+});
+</code></pre>
+</div><h2 id="🗄️-Database-Schema-Drizzle-ORM">🗄️ Database Schema (Drizzle ORM)</h2>
+<div class="file-block" id="🗄️-Database-Schema-Drizzle-ORM-index_ts">
+  <div class="file-header">📄 index.ts</div>
+  <pre><code class="language-typescript">import { drizzle } from &quot;drizzle-orm/node-postgres&quot;;
+import pg from &quot;pg&quot;;
+import * as schema from &quot;./schema&quot;;
+
+const { Pool } = pg;
+
+if (!process.env.DATABASE_URL) {
+  throw new Error(
+    &quot;DATABASE_URL must be set. Did you forget to provision a database?&quot;,
+  );
+}
+
+export const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+export const db = drizzle(pool, { schema });
+
+export * from &quot;./schema&quot;;
+</code></pre>
+</div>
+
+<div class="file-block" id="🗄️-Database-Schema-Drizzle-ORM-schema-index_ts">
+  <div class="file-header">📄 schema/index.ts</div>
+  <pre><code class="language-typescript">export * from &quot;./repairs&quot;;
+export * from &quot;./settings&quot;;
+</code></pre>
+</div>
+
+<div class="file-block" id="🗄️-Database-Schema-Drizzle-ORM-schema-repairs_ts">
+  <div class="file-header">📄 schema/repairs.ts</div>
+  <pre><code class="language-typescript">import { pgTable, serial, text, numeric, timestamp, integer } from &quot;drizzle-orm/pg-core&quot;;
+import { createInsertSchema } from &quot;drizzle-zod&quot;;
+import { z } from &quot;zod/v4&quot;;
+
+export const repairsTable = pgTable(&quot;repairs&quot;, {
+  id: serial(&quot;id&quot;).primaryKey(),
+  jobNumber: text(&quot;job_number&quot;).notNull().unique(),
+  customerName: text(&quot;customer_name&quot;).notNull(),
+  customerPhone: text(&quot;customer_phone&quot;),
+  phoneModel: text(&quot;phone_model&quot;).notNull(),
+  imei: text(&quot;imei&quot;),
+  lockCode: text(&quot;lock_code&quot;),
+  lockType: text(&quot;lock_type&quot;).default(&quot;none&quot;), // pin | pattern | none
+  symptoms: text(&quot;symptoms&quot;).notNull(),
+  parts: text(&quot;parts&quot;),
+  repairDetail: text(&quot;repair_detail&quot;),
+  cost: numeric(&quot;cost&quot;, { precision: 10, scale: 2 }),
+  price: numeric(&quot;price&quot;, { precision: 10, scale: 2 }),
+  profit: numeric(&quot;profit&quot;, { precision: 10, scale: 2 }),
+  status: text(&quot;status&quot;).notNull().default(&quot;received&quot;),
+  technicianNote: text(&quot;technician_note&quot;),
+  createdAt: timestamp(&quot;created_at&quot;).defaultNow().notNull(),
+  updatedAt: timestamp(&quot;updated_at&quot;).defaultNow(),
+});
+
+export const insertRepairSchema = createInsertSchema(repairsTable).omit({
+  id: true,
+  jobNumber: true,
+  profit: true,
+  createdAt: true,
+  updatedAt: true,
+});
+
+export type InsertRepair = z.infer&lt;typeof insertRepairSchema&gt;;
+export type Repair = typeof repairsTable.$inferSelect;
+
+export const jobCounterTable = pgTable(&quot;job_counter&quot;, {
+  id: serial(&quot;id&quot;).primaryKey(),
+  year: integer(&quot;year&quot;).notNull(),
+  count: integer(&quot;count&quot;).notNull().default(0),
+});
+</code></pre>
+</div>
+
+<div class="file-block" id="🗄️-Database-Schema-Drizzle-ORM-schema-settings_ts">
+  <div class="file-header">📄 schema/settings.ts</div>
+  <pre><code class="language-typescript">import { pgTable, text, timestamp } from &quot;drizzle-orm/pg-core&quot;;
+
+export const appSettingsTable = pgTable(&quot;app_settings&quot;, {
+  key: text(&quot;key&quot;).primaryKey(),
+  value: text(&quot;value&quot;).notNull(),
+  updatedAt: timestamp(&quot;updated_at&quot;).defaultNow(),
+});
+</code></pre>
+</div><h2 id="📐-API-Spec">📐 API Spec</h2>
+<div class="file-block" id="📐-API-Spec-openapi_yaml">
+  <div class="file-header">📄 openapi.yaml</div>
+  <pre><code class="language-yaml">openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: Repair Shop Management API - ศูนย์ซ่อมมือถือรัตภูมิ By ฟู่เฮงโมบาย
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: repairs
+    description: Repair job operations
+  - name: summary
+    description: Income summary operations
+
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        &quot;200&quot;:
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: &quot;#/components/schemas/HealthStatus&quot;
+
+  /repairs:
+    get:
+      operationId: listRepairs
+      tags: [repairs]
+      summary: List all repair jobs
+      parameters:
+        - name: status
+          in: query
+          schema:
+            type: string
+        - name: search
+          in: query
+          schema:
+            type: string
+      responses:
+        &quot;200&quot;:
+          description: List of repair jobs
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: &quot;#/components/schemas/Repair&quot;
+    post:
+      operationId: createRepair
+      tags: [repairs]
+      summary: Create a new repair job
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: &quot;#/components/schemas/RepairInput&quot;
+      responses:
+        &quot;201&quot;:
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: &quot;#/components/schemas/Repair&quot;
+
+  /repairs/{id}:
+    get:
+      operationId: getRepair
+      tags: [repairs]
+      summary: Get a repair job by ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        &quot;200&quot;:
+          description: Repair job
+          content:
+            application/json:
+              schema:
+                $ref: &quot;#/components/schemas/Repair&quot;
+        &quot;404&quot;:
+          description: Not found
+    patch:
+      operationId: updateRepair
+      tags: [repairs]
+      summary: Update a repair job
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: &quot;#/components/schemas/RepairUpdate&quot;
+      responses:
+        &quot;200&quot;:
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: &quot;#/components/schemas/Repair&quot;
+        &quot;404&quot;:
+          description: Not found
+    delete:
+      operationId: deleteRepair
+      tags: [repairs]
+      summary: Delete a repair job
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        &quot;204&quot;:
+          description: Deleted
+        &quot;404&quot;:
+          description: Not found
+
+  /repairs/summary/daily:
+    get:
+      operationId: getDailySummary
+      tags: [summary]
+      summary: Get daily income summary
+      parameters:
+        - name: date
+          in: query
+          schema:
+            type: string
+      responses:
+        &quot;200&quot;:
+          description: Daily summary
+          content:
+            application/json:
+              schema:
+                $ref: &quot;#/components/schemas/IncomeSummary&quot;
+
+  /repairs/summary/monthly:
+    get:
+      operationId: getMonthlySummary
+      tags: [summary]
+      summary: Get monthly income summary
+      parameters:
+        - name: year
+          in: query
+          schema:
+            type: integer
+        - name: month
+          in: query
+          schema:
+            type: integer
+      responses:
+        &quot;200&quot;:
+          description: Monthly summary
+          content:
+            application/json:
+              schema:
+                $ref: &quot;#/components/schemas/IncomeSummary&quot;
+
+  /repairs/summary/yearly:
+    get:
+      operationId: getYearlySummary
+      tags: [summary]
+      summary: Get yearly income summary
+      parameters:
+        - name: year
+          in: query
+          schema:
+            type: integer
+      responses:
+        &quot;200&quot;:
+          description: Yearly summary
+          content:
+            application/json:
+              schema:
+                $ref: &quot;#/components/schemas/IncomeSummary&quot;
+
+  /track:
+    get:
+      operationId: trackRepair
+      tags: [repairs]
+      summary: Public tracking - customer looks up their own repair
+      parameters:
+        - name: q
+          in: query
+          required: true
+          description: Job number or customer phone number
+          schema:
+            type: string
+      responses:
+        &quot;200&quot;:
+          description: Public repair status results
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: &quot;#/components/schemas/PublicRepair&quot;
+
+  /repairs/stats/overview:
+    get:
+      operationId: getRepairStats
+      tags: [summary]
+      summary: Get overview stats (counts by status, totals)
+      responses:
+        &quot;200&quot;:
+          description: Overview stats
+          content:
+            application/json:
+              schema:
+                $ref: &quot;#/components/schemas/RepairStats&quot;
+
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+
+    Repair:
+      type: object
+      required:
+        - id
+        - jobNumber
+        - customerName
+        - phoneModel
+        - symptoms
+        - status
+        - createdAt
+      properties:
+        id:
+          type: integer
+        jobNumber:
+          type: string
+        customerName:
+          type: string
+        customerPhone:
+          type: [&quot;string&quot;, &quot;null&quot;]
+        phoneModel:
+          type: string
+        imei:
+          type: [&quot;string&quot;, &quot;null&quot;]
+        lockCode:
+          type: [&quot;string&quot;, &quot;null&quot;]
+        lockType:
+          type: [&quot;string&quot;, &quot;null&quot;]
+          description: &quot;pin | pattern | none&quot;
+        symptoms:
+          type: string
+        parts:
+          type: [&quot;string&quot;, &quot;null&quot;]
+          description: Parts used in repair
+        repairDetail:
+          type: [&quot;string&quot;, &quot;null&quot;]
+        cost:
+          type: [&quot;number&quot;, &quot;null&quot;]
+          description: Cost (ทุน)
+        price:
+          type: [&quot;number&quot;, &quot;null&quot;]
+          description: Repair price charged to customer
+        profit:
+          type: [&quot;number&quot;, &quot;null&quot;]
+          description: Profit (กำไร) = price - cost
+        status:
+          type: string
+          description: &quot;received | repairing | repaired | returned | claim_received | claim_repairing | claim_repaired | claim_returned&quot;
+        technicianNote:
+          type: [&quot;string&quot;, &quot;null&quot;]
+        createdAt:
+          type: string
+        updatedAt:
+          type: [&quot;string&quot;, &quot;null&quot;]
+
+    RepairInput:
+      type: object
+      required:
+        - customerName
+        - phoneModel
+        - symptoms
+      properties:
+        customerName:
+          type: string
+        customerPhone:
+          type: string
+        phoneModel:
+          type: string
+        imei:
+          type: string
+        lockCode:
+          type: string
+        lockType:
+          type: string
+          description: &quot;pin | pattern | none&quot;
+        symptoms:
+          type: string
+        parts:
+          type: string
+        repairDetail:
+          type: string
+        cost:
+          type: number
+        price:
+          type: number
+        status:
+          type: string
+        technicianNote:
+          type: string
+
+    RepairUpdate:
+      type: object
+      properties:
+        customerName:
+          type: string
+        customerPhone:
+          type: string
+        phoneModel:
+          type: string
+        imei:
+          type: string
+        lockCode:
+          type: string
+        lockType:
+          type: string
+        symptoms:
+          type: string
+        parts:
+          type: string
+        repairDetail:
+          type: string
+        cost:
+          type: number
+        price:
+          type: number
+        status:
+          type: string
+        technicianNote:
+          type: string
+
+    IncomeSummary:
+      type: object
+      required:
+        - totalRevenue
+        - totalCost
+        - totalProfit
+        - repairCount
+        - period
+      properties:
+        period:
+          type: string
+        totalRevenue:
+          type: number
+        totalCost:
+          type: number
+        totalProfit:
+          type: number
+        repairCount:
+          type: integer
+        items:
+          type: array
+          items:
+            $ref: &quot;#/components/schemas/SummaryItem&quot;
+
+    SummaryItem:
+      type: object
+      required:
+        - label
+        - revenue
+        - cost
+        - profit
+        - count
+      properties:
+        label:
+          type: string
+        revenue:
+          type: number
+        cost:
+          type: number
+        profit:
+          type: number
+        count:
+          type: integer
+
+    PublicRepair:
+      type: object
+      required:
+        - jobNumber
+        - phoneModel
+        - status
+        - createdAt
+      properties:
+        jobNumber:
+          type: string
+        customerName:
+          type: string
+        phoneModel:
+          type: string
+        symptoms:
+          type: string
+        parts:
+          type: [&quot;string&quot;, &quot;null&quot;]
+        repairDetail:
+          type: [&quot;string&quot;, &quot;null&quot;]
+        status:
+          type: string
+        price:
+          type: [&quot;number&quot;, &quot;null&quot;]
+        createdAt:
+          type: string
+        updatedAt:
+          type: [&quot;string&quot;, &quot;null&quot;]
+
+    RepairStats:
+      type: object
+      required:
+        - total
+        - byStatus
+        - todayCount
+        - todayRevenue
+      properties:
+        total:
+          type: integer
+        byStatus:
+          type: object
+          additionalProperties:
+            type: integer
+        todayCount:
+          type: integer
+        todayRevenue:
+          type: number
+        pendingCount:
+          type: integer
+</code></pre>
+</div>
+</div>
+<script>hljs.highlightAll();</script>
+</body>
+</html>

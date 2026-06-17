@@ -1,0 +1,449 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: Repair Shop Management API - ศูนย์ซ่อมมือถือรัตภูมิ By ฟู่เฮงโมบาย
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: repairs
+    description: Repair job operations
+  - name: summary
+    description: Income summary operations
+
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+
+  /repairs:
+    get:
+      operationId: listRepairs
+      tags: [repairs]
+      summary: List all repair jobs
+      parameters:
+        - name: status
+          in: query
+          schema:
+            type: string
+        - name: search
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: List of repair jobs
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Repair"
+    post:
+      operationId: createRepair
+      tags: [repairs]
+      summary: Create a new repair job
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/RepairInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Repair"
+
+  /repairs/{id}:
+    get:
+      operationId: getRepair
+      tags: [repairs]
+      summary: Get a repair job by ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Repair job
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Repair"
+        "404":
+          description: Not found
+    patch:
+      operationId: updateRepair
+      tags: [repairs]
+      summary: Update a repair job
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/RepairUpdate"
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Repair"
+        "404":
+          description: Not found
+    delete:
+      operationId: deleteRepair
+      tags: [repairs]
+      summary: Delete a repair job
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+        "404":
+          description: Not found
+
+  /repairs/summary/daily:
+    get:
+      operationId: getDailySummary
+      tags: [summary]
+      summary: Get daily income summary
+      parameters:
+        - name: date
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Daily summary
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/IncomeSummary"
+
+  /repairs/summary/monthly:
+    get:
+      operationId: getMonthlySummary
+      tags: [summary]
+      summary: Get monthly income summary
+      parameters:
+        - name: year
+          in: query
+          schema:
+            type: integer
+        - name: month
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Monthly summary
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/IncomeSummary"
+
+  /repairs/summary/yearly:
+    get:
+      operationId: getYearlySummary
+      tags: [summary]
+      summary: Get yearly income summary
+      parameters:
+        - name: year
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Yearly summary
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/IncomeSummary"
+
+  /track:
+    get:
+      operationId: trackRepair
+      tags: [repairs]
+      summary: Public tracking - customer looks up their own repair
+      parameters:
+        - name: q
+          in: query
+          required: true
+          description: Job number or customer phone number
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Public repair status results
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/PublicRepair"
+
+  /repairs/stats/overview:
+    get:
+      operationId: getRepairStats
+      tags: [summary]
+      summary: Get overview stats (counts by status, totals)
+      responses:
+        "200":
+          description: Overview stats
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/RepairStats"
+
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+
+    Repair:
+      type: object
+      required:
+        - id
+        - jobNumber
+        - customerName
+        - phoneModel
+        - symptoms
+        - status
+        - createdAt
+      properties:
+        id:
+          type: integer
+        jobNumber:
+          type: string
+        customerName:
+          type: string
+        customerPhone:
+          type: ["string", "null"]
+        phoneModel:
+          type: string
+        imei:
+          type: ["string", "null"]
+        lockCode:
+          type: ["string", "null"]
+        lockType:
+          type: ["string", "null"]
+          description: "pin | pattern | none"
+        symptoms:
+          type: string
+        parts:
+          type: ["string", "null"]
+          description: Parts used in repair
+        repairDetail:
+          type: ["string", "null"]
+        cost:
+          type: ["number", "null"]
+          description: Cost (ทุน)
+        price:
+          type: ["number", "null"]
+          description: Repair price charged to customer
+        profit:
+          type: ["number", "null"]
+          description: Profit (กำไร) = price - cost
+        status:
+          type: string
+          description: "received | repairing | repaired | returned | claim_received | claim_repairing | claim_repaired | claim_returned"
+        technicianNote:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+        updatedAt:
+          type: ["string", "null"]
+
+    RepairInput:
+      type: object
+      required:
+        - customerName
+        - phoneModel
+        - symptoms
+      properties:
+        customerName:
+          type: string
+        customerPhone:
+          type: string
+        phoneModel:
+          type: string
+        imei:
+          type: string
+        lockCode:
+          type: string
+        lockType:
+          type: string
+          description: "pin | pattern | none"
+        symptoms:
+          type: string
+        parts:
+          type: string
+        repairDetail:
+          type: string
+        cost:
+          type: number
+        price:
+          type: number
+        status:
+          type: string
+        technicianNote:
+          type: string
+
+    RepairUpdate:
+      type: object
+      properties:
+        customerName:
+          type: string
+        customerPhone:
+          type: string
+        phoneModel:
+          type: string
+        imei:
+          type: string
+        lockCode:
+          type: string
+        lockType:
+          type: string
+        symptoms:
+          type: string
+        parts:
+          type: string
+        repairDetail:
+          type: string
+        cost:
+          type: number
+        price:
+          type: number
+        status:
+          type: string
+        technicianNote:
+          type: string
+
+    IncomeSummary:
+      type: object
+      required:
+        - totalRevenue
+        - totalCost
+        - totalProfit
+        - repairCount
+        - period
+      properties:
+        period:
+          type: string
+        totalRevenue:
+          type: number
+        totalCost:
+          type: number
+        totalProfit:
+          type: number
+        repairCount:
+          type: integer
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/SummaryItem"
+
+    SummaryItem:
+      type: object
+      required:
+        - label
+        - revenue
+        - cost
+        - profit
+        - count
+      properties:
+        label:
+          type: string
+        revenue:
+          type: number
+        cost:
+          type: number
+        profit:
+          type: number
+        count:
+          type: integer
+
+    PublicRepair:
+      type: object
+      required:
+        - jobNumber
+        - phoneModel
+        - status
+        - createdAt
+      properties:
+        jobNumber:
+          type: string
+        customerName:
+          type: string
+        phoneModel:
+          type: string
+        symptoms:
+          type: string
+        parts:
+          type: ["string", "null"]
+        repairDetail:
+          type: ["string", "null"]
+        status:
+          type: string
+        price:
+          type: ["number", "null"]
+        createdAt:
+          type: string
+        updatedAt:
+          type: ["string", "null"]
+
+    RepairStats:
+      type: object
+      required:
+        - total
+        - byStatus
+        - todayCount
+        - todayRevenue
+      properties:
+        total:
+          type: integer
+        byStatus:
+          type: object
+          additionalProperties:
+            type: integer
+        todayCount:
+          type: integer
+        todayRevenue:
+          type: number
+        pendingCount:
+          type: integer
